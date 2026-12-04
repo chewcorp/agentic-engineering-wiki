@@ -16,6 +16,8 @@ sources:
     resource: "OpenAI, business guide PDF, section 'Plan for human intervention' — https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf"
   - title: "Build an SRE agent for incident response"
     resource: "OpenAI Cookbook, 10 September 2026 — https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/agents_api/apps/sev_bot/README.md"
+  - title: "Site Reliability Engineering: How Google Runs Production Systems, 2nd Edition"
+    resource: "Beyer, Jones, Leng, Huska, Petoff, Murphy (eds.), ch. 21 (The Safety and Reliability of AI Solutions; Continuous Preparedness)"
 ---
 
 An autonomous agent that acts on live systems will meet situations nobody
@@ -51,7 +53,24 @@ pre-approved responses, and acts autonomously only when a diagnosis matches
 one. Three conditions route the incident to a human or a more capable worker
 as a named runbook step: an unmatched diagnosis, an exceeded retry or failure
 threshold, or an action above a risk line. Low agent success rates argue for
-keeping the envelope narrow. Inside it, the
+keeping the envelope narrow.
+
+Google's SRE book describes the same shape for incident mitigation, which
+it treats as selection rather than discovery. Its incident-response AI
+reads alert types, error codes, metrics, time of day and system traits and
+picks from a predefined set (roll back, drain, scale up), presenting a
+recommendation with a confidence such as "95% confidence that a rollback
+will mitigate" while a person decides. Below a confidence threshold the
+recommendation is not shown at all, so a weak guess never reaches a tired
+on-caller. Root-cause analysis, by contrast, is open-ended investigation
+and stays outside the envelope. The book adds two conditions on the risk
+line. It is contextual: a command that is safe on a quiet morning can be
+catastrophic at peak, so every action gets a real-time risk check against
+deployment freezes, [error budgets](../operations/agent-error-budget.md)
+and active incidents before it runs. And
+the agent must show its reasoning, the signals it used and its confidence,
+so a person can check why before trusting what. Each pre-approved action is
+also easiest to trust when it is [reversible](reversible-agent-actions.md). Inside it, the
 [diagnose-by-default posture](diagnose-by-default-act-by-exception.md) and the
 [degradation ladder](../orchestration/degradation-ladder.md) apply, and the
 pre-approved responses are easiest to define as

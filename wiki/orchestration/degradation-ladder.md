@@ -16,6 +16,8 @@ sources:
     resource: "Chen et al., ch. 9, on fallback to a safe default"
   - title: "AI Agents"
     resource: "AI Agents (Koenigstein), ch. 7, The Need for a Fallback Guy; Strict JSON Mode Is Not the Cure"
+  - title: "Site Reliability Engineering: How Google Runs Production Systems, 2nd Edition"
+    resource: "Beyer, Jones, Leng, Huska, Petoff, Murphy (eds.), ch. 21 (The Safety and Reliability of AI Solutions: break-glass, AI error budget)"
 ---
 
 An agent system that is either fully up or fully down gives its operators, and
@@ -50,6 +52,15 @@ model call, because a fallback that struggles with the schema breaks the system
 even when its answers are reasonable. Its decisions can also differ from the
 primary model's, as [schema-valid decisions can diverge](../evaluation/schema-valid-decisions-can-diverge.md)
 describes.
+
+Google's SRE book supplies two software-native rungs for operating agents.
+An exhausted [agent error budget](../operations/agent-error-budget.md)
+drops the agent automatically from autonomous execution to human-approved
+advice. At the bottom, a **break-glass** mechanism lets a person block an
+agent's production access immediately, which the authors keep essential
+even for mature agents. They give it a second purpose as well: engineers
+work with agents more confidently when they know they can stop an action
+underway or planned.
 
 In practice each rung needs a concrete, pre-built configuration, and each
 workload (channels, scheduled jobs, individual agents) needs a droppability

@@ -11,6 +11,8 @@ sources:
     resource: "Andrew S. Grove (1983, 2015 ed.), ch. 3 (Delegation as Leverage)"
   - title: "High Output Management"
     resource: "Andrew S. Grove (1983, 2015 ed.), ch. 12 (delegating versus abdicating)"
+  - title: "Observability in the AI-Native Era"
+    resource: "Hilliary Lipsig, Andreas Grabner, Robert Rati, ch. 10 (Evolving trust; A trust framework was born)"
 ---
 
 Grove's rule is short: **"Delegation without follow-through is abdication."**
@@ -59,6 +61,33 @@ Grove applies production quality-assurance principles to monitoring:
 - **Go into detail at random.** Check details often enough to confirm
   satisfactory progress. Checking every detail is like testing 100% of a
   factory's output.
+
+## A worked trust ladder
+
+Lipsig, Grabner and Rati's case study shows the sampling rate coming down in
+practice, one task at a time. Their fictional company's working group
+generalised what its teams did into three phases per task:
+
+1. **Experiment.** Dry-run the agent outside production, build a benchmark
+   for the task, and set a team-specific score threshold for readiness.
+   Start with a low-risk, high-value task and decide how much access the
+   agent gets.
+2. **Trust.** Review every suggestion against the threshold, adjust the
+   agent's knowledge or prompts, and test on production data until
+   confident; then let suggestions for that task apply without review.
+3. **Verify.** Replace per-suggestion review with scheduled after-the-fact
+   review, its cadence set by volume and criticality and loosened as trust
+   holds. The SRE team's cadence went from every change to daily, every
+   other day, weekly and finally almost nothing, with alerts on applied
+   changes throughout. Then pick the next task and start again.
+
+Two details make the ladder work. Accuracy was defined operationally, as a
+suggestion accepted without modification, with a target of 80%, so the
+threshold was countable; it is the same measure as the helpfulness
+objective in an [agent error budget](agent-error-budget.md). And review had to be consistent across a team:
+when some developers scrutinised suggestions and others accepted them
+blindly, the record of the agent's performance meant nothing until the
+practice was made uniform.
 
 ## Delegating decisions
 

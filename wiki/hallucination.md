@@ -14,6 +14,8 @@ sources:
     resource: "AI Engineering (Chip Huyen), ch. 4"
   - title: "Taking Testing Seriously"
     resource: "Taking Testing Seriously (James Bach, Michael Bolton), ch. 7"
+  - title: "Observability in the AI-Native Era"
+    resource: "Hilliary Lipsig, Andreas Grabner, Robert Rati, ch. 2 (Choosing a language model; What can and will go wrong)"
 ---
 
 An LLM is a [document-completion engine that mimics its training
@@ -81,6 +83,18 @@ grounding](context/context-grounding.md) attacks the same problem from the suppl
 side, by giving the model the facts it needs so it has less occasion to
 invent them, and [argument hallucination](harness/argument-hallucination.md) is the
 specific case of this failure mode inside tool-call arguments.
+
+Lipsig, Grabner and Rati separate hallucination from plain **error**,
+because the two call for different fixes. A hallucination is output not
+rooted in any data: asked how to diagnose TCP socket exhaustion, one model
+invented a causal link to firewall rules and cited URLs that do not exist.
+An error is grounded but wrong: a larger model cited real sources and then
+reasoned badly from them, claiming a stateful firewall causes socket
+exhaustion when it can only suffer from it; a model miscounting the letters
+in a word is the same kind of failure. Hallucination is reduced by
+grounding (retrieval, tools that query real systems, a model with more of
+the relevant domain in its training); error needs checking of the
+reasoning itself, which grounding alone does not supply.
 
 Hallucination also compounds [inconsistency](output-consistency-and-robustness.md):
 because generation is probabilistic, the same prompt can hallucinate on one

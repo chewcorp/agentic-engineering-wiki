@@ -9,6 +9,8 @@ description: >
 sources:
   - title: "High Output Management"
     resource: "Andrew S. Grove (1983, 2015 ed.), ch. 16"
+  - title: "Observability in the AI-Native Era"
+    resource: "Hilliary Lipsig, Andreas Grabner, Robert Rati, ch. 6 (framing the agent as apprentice)"
 ---
 
 Grove argues that managers should train their own people rather than leave it
@@ -72,6 +74,20 @@ Grove's steps that transfer:
   subordinates, who will not be confused and whose critique improves it.
 - Expect the teacher to learn most: building the course sharpens the
   director's understanding of the work.
+
+## The apprentice cycle
+
+Lipsig, Grabner and Rati frame a new operations agent the same way: as an
+apprentice to be trained into a master. The cycle is to give it tools for
+the data it needs, give it written guidance for the bigger tasks, then
+measure its results, refine the instructions and feed back until it is
+competent. Before the first run they ask four questions the director has to
+answer, because an untrained agent cannot: how the agent knows which data
+to query (whether a "problem" means a log line, a metric or a platform
+concept), how to stop inefficient queries from running up cost (often by
+[giving it use-case-specific tools](../harness/use-case-specific-query-tools.md)),
+how to keep it away from confidential or irrelevant data, and how to stop
+that data leaking to the other systems it talks to.
 
 Once training is under way, the trigger for each new lesson is usually a
 correction given more than once, which is
