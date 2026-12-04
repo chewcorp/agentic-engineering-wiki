@@ -7,6 +7,8 @@ evidence: weak
 sources:
   - title: "AI Agents"
     resource: "AI Agents (Koenigstein), ch. 4, Worked Example: A Multi-Agent Research Team (Table 4-5)"
+  - title: "AI Agents"
+    resource: "AI Agents (Koenigstein), ch. 4, The Big Picture; Reasoning models"
 ---
 
 The book's multi-agent research team assigns a model tier to each role. The
@@ -24,7 +26,16 @@ and potential hallucination in addition to the model supplying its sources.
 
 The reasoning behind the split is that a decision which filters or routes
 everything downstream justifies a stronger model, while a draft produced under
-narrow instructions does not. The same logic appears in
+narrow instructions does not. The book frames this as hiring: each model family
+has its own skill profile, and reasoning models are the team's "thinkers".
+They are close to ordinary decoder-only models in architecture; what differs
+is the inference loop, which generates intermediate reasoning, sometimes
+explores several solution paths in parallel and keeps the most consistent
+one (the mechanism of [self-consistency
+decoding](../reasoning/self-consistency-decoding.md)). The trade is slower
+generation for more reliable decisions, which is worth paying only at the
+roles where a decision is made. Within one model, the same trade is made
+per step with a [thinking switch and budget](../reasoning/thinking-mode-and-budget.md). The same logic appears in
 [tree of thoughts](../reasoning/tree-of-thoughts.md), where the evaluator is
 stronger than the proposer because its routing decision is the high-impact one.
 Narrow prompts are what make the tiering safe. In the book the analyst must call

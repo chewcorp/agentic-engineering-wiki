@@ -88,7 +88,8 @@ He also notes that building the language is often co-creation rather than
 retrieval: experts' own understanding has gaps, especially around edge
 cases, and asking questions surfaces them. That is the job of an
 interviewing pass such as [grilling the design
-tree](../development/grilling-the-design-tree.md).
+tree](../development/grilling-the-design-tree.md). Building the model the
+language names is [knowledge crunching](knowledge-crunching-for-agent-context.md).
 
 Vernon adds that a list of nouns is not yet a language. Developers
 overweight nouns, but the model is in what the components do, so he

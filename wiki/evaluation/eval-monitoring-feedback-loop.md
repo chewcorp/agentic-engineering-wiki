@@ -14,6 +14,8 @@ sources:
     resource: "Observability Engineering, 2nd ed. (Majors, Fong-Jones, Miranda), ch. 21"
   - title: "AI Agents"
     resource: "Nicole Koenigstein, ch. 8, Observing Agents in the Wild: Post-Deployment Evaluation"
+  - title: "Site Reliability Engineering: How Google Runs Production Systems, 2nd Edition"
+    resource: "Beyer, Jones, Leng, Huska, Petoff, Murphy (eds.), ch. 21 (Eliminating toil; Case study: AI Operator)"
 ---
 
 Offline evaluation and production monitoring have the same job: catching
@@ -33,6 +35,12 @@ as separate pre-deploy and post-deploy stages:
   the same class of failure is caught before the next deploy. Prune fixtures
   that no longer reflect real usage. This is the continuous form of
   [mining real usage for eval samples](eval-sample-sourcing.md).
+  Google's SRE book wires two such triggers into operating agents. When a
+  person reopens a ticket an agent resolved, the ticket enters evaluation,
+  which works out why the fix failed and retunes the playbook the agent ran.
+  And its AI Operator's evaluation framework compares the agent's actions on
+  past incidents with how human experts handled them ("golden data"), with an
+  LLM judge writing a critique and a suggested fix for each misdiagnosis.
 
 **Expect a drop on first contact.** A suite built before launch usually
 scores sharply lower once real traffic arrives. Generic public benchmarks

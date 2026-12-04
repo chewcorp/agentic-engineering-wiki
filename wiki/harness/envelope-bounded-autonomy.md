@@ -18,6 +18,8 @@ sources:
     resource: "OpenAI Cookbook, 10 September 2026 — https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/agents_api/apps/sev_bot/README.md"
   - title: "Site Reliability Engineering: How Google Runs Production Systems, 2nd Edition"
     resource: "Beyer, Jones, Leng, Huska, Petoff, Murphy (eds.), ch. 21 (The Safety and Reliability of AI Solutions; Continuous Preparedness)"
+  - title: "Observability in the AI-Native Era"
+    resource: "Lipsig, Grabner and Rati, ch. 8 (Use case: AI and GitOps; How to approach auto scaling)"
 ---
 
 An autonomous agent that acts on live systems will meet situations nobody
@@ -54,6 +56,16 @@ one. Three conditions route the incident to a human or a more capable worker
 as a named runbook step: an unmatched diagnosis, an exceeded retry or failure
 threshold, or an action above a risk line. Low agent success rates argue for
 keeping the envelope narrow.
+
+HolmesGPT, as described in *Observability in the AI-Native Era*, makes the
+catalogue concrete. Each runbook is a YAML file with a match condition (for
+example a regular expression on the issue name for failed rollouts) and the
+investigation instructions to follow, so that, in the authors' words, there is
+"no need to let it guess or invent." The same authors put a ceiling on the
+magnitude of a repeated action, not only on its kind: a scaling agent must not
+be allowed to scale up without end, because scaling that is needed again and
+again is itself a sign of a problem that a person should look at. Hitting that
+ceiling is one more way of leaving the envelope.
 
 Google's SRE book describes the same shape for incident mitigation, which
 it treats as selection rather than discovery. Its incident-response AI

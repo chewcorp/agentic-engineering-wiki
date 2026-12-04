@@ -13,6 +13,8 @@ sources:
     resource: "Andrew S. Grove (1983, 2015 ed.), ch. 12 (delegating versus abdicating)"
   - title: "Observability in the AI-Native Era"
     resource: "Hilliary Lipsig, Andreas Grabner, Robert Rati, ch. 10 (Evolving trust; A trust framework was born)"
+  - title: "AI Agents"
+    resource: "AI Agents (Koenigstein), ch. 7, Monitoring Your Agents (Table 7-2 and the monitoring-granularity sidebar)"
 ---
 
 Grove's rule is short: **"Delegation without follow-through is abdication."**
@@ -61,6 +63,14 @@ Grove applies production quality-assurance principles to monitoring:
 - **Go into detail at random.** Check details often enough to confirm
   satisfactory progress. Checking every detail is like testing 100% of a
   factory's output.
+- **Sample failures fully and successes partly, and go back to full when
+  conditions change.** Koenigstein's rule for an agent's traces is the same
+  rule written as numbers: keep every trace in development and test; in
+  production keep every failed run but only about 10 to 25% of successful
+  ones, enough to still see reasoning drift; and return to 100% during an
+  incident or after a major architectural change. The return to full
+  sampling is the monitoring side of tightening supervision when the
+  environment changes.
 
 ## A worked trust ladder
 

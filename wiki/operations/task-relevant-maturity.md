@@ -10,6 +10,8 @@ sources:
     resource: "Andrew S. Grove (1983, 2015 ed.), ch. 12"
   - title: "Site Reliability Engineering: How Google Runs Production Systems, 2nd Edition"
     resource: "Beyer, Jones, Leng, Huska, Petoff, Murphy (eds.), ch. 21 (The Safety and Reliability of AI Solutions; Continuous Preparedness)"
+  - title: "Observability in the AI-Native Era"
+    resource: "Lipsig, Grabner and Rati, ch. 8 (Use case: AI and GitOps)"
 ---
 
 Grove argues there is no single best management style. The variable that
@@ -67,13 +69,18 @@ Google's SRE book turns the same idea into a rule for production agents:
 "no root on day one", because trust is earned. An agent starts [read-only](../harness/diagnose-by-default-act-by-exception.md),
 diagnosing without changing state; after consistent success in evaluation
 and real use it may propose actions for human approval; only later does it
-execute low-risk tasks autonomously. The authors' aim is to prevent
+execute low-risk tasks autonomously. The same book grades those steps as
+[autonomy levels](autonomy-levels.md). The authors' aim is to prevent
 autonomy from exceeding proven competence, and they order the controls
 accordingly: least-privilege access and dry-run auditing come first, and
 anomaly detection and automated mitigation are layered on only once those
 are proven. The agent's mistakes and the corrections humans make feed back
 into its improvement, which is how it climbs. The [agent error
 budget](agent-error-budget.md) is the mechanism that moves it back down.
+Lipsig, Grabner and Rati give the same order for an agent wired to a
+deployment system: implement its read and investigate actions first, and
+expand to automated remediation only once confidence in its configuration and
+runbooks has been established.
 
 Grove's reason to raise TRM fast is leverage: the high-TRM style costs the
 director the least time, so it frees attention for other work (see
