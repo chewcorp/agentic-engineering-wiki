@@ -57,7 +57,7 @@ Grove's qualifiers on the process:
 
 Grove's Cindy example turns a plan into execution with the production tools:
 she fixed which steps had to be done before release, scheduled them with
-[time offsets back from the limiting step](limiting-step-and-time-offsets.md),
+[time offsets back from the limiting step](../orchestration/limiting-step-and-time-offsets.md),
 got the delivering group to agree the schedule, and published weekly
 performance against it as a [leading indicator](leading-indicators.md) that
 also surfaced potential problems early. Turning the chosen actions into

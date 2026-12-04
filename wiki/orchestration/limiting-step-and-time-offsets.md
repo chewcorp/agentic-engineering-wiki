@@ -63,4 +63,4 @@ of it.
 Grove's high-volume variant adds a caution: a continuous line gains
 predictability at the expense of flexibility, and if a condition drifts out of
 spec unseen, everything produced until discovery is lost. That is the case for
-[inspection at the lowest-value stage](inspection-at-the-lowest-value-stage.md).
+[inspection at the lowest-value stage](../operations/inspection-at-the-lowest-value-stage.md).
