@@ -1,6 +1,6 @@
 ---
 name: agentic-wiki
-description: Look up agentic engineering knowledge — prompting, context and memory, reasoning techniques, tool/harness design, agent orchestration, evaluation, automated optimization, agent security, and building software with coding agents. Use when designing, debugging, or reviewing an LLM-based agent or application and you want grounded, sourced guidance rather than recall.
+description: Look up agentic engineering knowledge — prompting, context and memory, reasoning techniques, tool/harness design, agent orchestration, evaluation, automated optimization, agent security, building software with coding agents, and directing and supervising agents as a workforce. Use when designing, debugging, or reviewing an LLM-based agent or application and you want grounded, sourced guidance rather than recall.
 ---
 
 # Agentic engineering wiki
@@ -30,6 +30,7 @@ time. Never load a whole folder.
 | How does it improve automatically (TextGrad, DSPy, harness evolution)?   | `optimization/`  |
 | How is it attacked and defended (injection, guardrails)?                 | `security/`      |
 | How do humans build software with agents (specs, ambiguity, patches)?    | `development/`   |
+| How do I direct and supervise agents (delegation, autonomy, output, review)? | `operations/` |
 
 Questions often span two folders, such as a tool-use failure, which touches
 `harness/` and `orchestration/`. Check each candidate. Each folder's

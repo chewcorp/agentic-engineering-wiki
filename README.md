@@ -25,7 +25,8 @@ wiki/                 the bundle: atomic concept notes
 ├── evaluation/       graders, eval suites, pass@k, ablations
 ├── optimization/     TextGrad, DSPy, harness evolution, self-adapting contexts
 ├── security/         prompt injection, guardrails, containment
-└── development/      building software with agents: specs, ambiguity, patches
+├── development/      building software with agents: specs, ambiguity, patches
+└── operations/       directing agents: delegation, supervision, output, review
 skills/agentic-wiki/  consumption skill (also exposed as .claude/skills)
 docs/wiki-rules.md    authoring rules: atomicity, linking, placement
 ```

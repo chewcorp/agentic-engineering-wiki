@@ -1,0 +1,78 @@
+---
+type: concept
+title: Training Is the Director's Job
+description: >
+  Raising an agent's competence through its standing instructions is among the
+  highest-leverage things its director can do, and the director should do it
+  personally, as a continuing process tied to how the work is actually done,
+  including teaching the agent to recognise when conditions have gone wrong.
+sources:
+  - title: "High Output Management"
+    resource: "Andrew S. Grove (1983, 2015 ed.), ch. 16"
+---
+
+Grove argues that managers should train their own people rather than leave it
+to training specialists. His premise is that a manager's output is the output
+of the organization, and of the two levers on individual performance,
+motivation and capability, training is the one that builds capability. For a
+director of agents the motivation lever does not apply; capability is the lever
+that is left, and an agent's capability on a task is set largely by what it is
+given to read: its standing instructions, skills and examples. Writing those
+is this note's sense of training.
+
+## Why it is high leverage
+
+Grove's arithmetic: four lectures cost him about 12 hours to prepare; ten
+students work about 20,000 hours the next year; a 1% improvement returns about
+200 hours for 12. He attaches the caveat that this holds only if the training
+addresses what the learners actually need to do their jobs better. A standing
+instruction read by every run of an agent compounds the same way (see
+[managerial leverage](managerial-leverage.md)).
+
+## Why the director, not a proxy
+
+- **It must match practice.** Canned courses taught by outsiders often fail
+  because they teach something other than how the organisation really works;
+  Intel's academic career-planning course clashed with its free-market
+  practice and demoralised its students. Generic agent instructions copied
+  from elsewhere carry the same risk.
+- **It must be a process, not an event.** Training should be systematic and
+  scheduled, "not a rescue effort summoned to solve the problem of the
+  moment." Grove's own pairing is with the
+  [scheduled review](scheduled-review-cadence.md) where gaps surface.
+- **It must come from a practising authority.** Only someone who does the work
+  knows what to teach. Grove warns that "much deeper knowledge of a task is
+  required to teach that task than simply to do it": skills you do in your
+  sleep are hard to put into words, and you will be tempted to pile on
+  background until the objective is lost. Writing an agent's instructions
+  exposes the same tacit gaps.
+
+## Teach the signs of trouble
+
+Grove's costliest case was an ion-implanter operator trained in the basic
+skills but not taught to recognise an out-of-tune machine. It drifted, she
+kept running it, and over $1 million of nearly finished wafers were scrapped.
+Teaching the operating steps is not enough; the learner also has to know the
+signs that conditions are wrong. For an agent that means stating the symptoms
+that should make it stop and escalate, which is the trigger
+[autonomy bounded by the prepared envelope](../harness/envelope-bounded-autonomy.md)
+depends on.
+
+## How to start
+
+Grove's steps that transfer:
+
+- List what needs teaching, from trivial facts (the restaurant's lost liquor
+  licence, which the untrained reservations clerk never passed on) to the
+  values and objectives of the group, which are what let a delegate decide as
+  the director would (see [task-relevant maturity](task-relevant-maturity.md)).
+- Start very small: one short course on the most urgent subject.
+- Treat the first version as a throwaway and try it first where mistakes
+  cost little; Grove gives his first run to his more knowledgeable
+  subordinates, who will not be confused and whose critique improves it.
+- Expect the teacher to learn most: building the course sharpens the
+  director's understanding of the work.
+
+Once training is under way, the trigger for each new lesson is usually a
+correction given more than once, which is
+[a repeated correction becoming a skill](../instructions/skill-as-repeated-correction.md).
