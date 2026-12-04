@@ -40,6 +40,7 @@ One OKF bundle, `wiki/`, with one level of pillar folders:
 | `optimization/`  | How does the system get improved automatically or improve itself?         |
 | `security/`      | How are agents attacked and defended?                                     |
 | `development/`   | How do humans build software with agents?                                 |
+| `operations/`    | How do you direct, supervise and measure agents doing work?               |
 
 - A note's folder is chosen by the **routing question it answers**, not by
   its source or by topic keywords. Folders are a routing aid for readers.
@@ -52,6 +53,16 @@ One OKF bundle, `wiki/`, with one level of pillar folders:
   `index.md`. It is reserved in OKF, so retrieval doesn't see it.
 - Filename = a descriptive kebab-case slug of the concept. The concept ID is
   the path without `.md` (for example `harness/tool-inventory`).
+
+### Placement rule: orchestration vs operations
+
+> If the note is about **how calls and agents are composed** (loop shape,
+> routing, supervisor topology, handoff protocol), it goes in
+> `orchestration/`. If it is about **how a person or agent directs agents
+> doing work** (what to delegate, how closely to supervise, how to measure
+> output, where to inspect, how to review and retrain), it goes in
+> `operations/`. Management sources written for human teams land in
+> `operations/` only through the mechanism that transfers to agents.
 
 ### Placement rule: prompting vs reasoning vs orchestration
 

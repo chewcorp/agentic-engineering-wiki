@@ -1,0 +1,64 @@
+---
+type: concept
+title: Task-Relevant Maturity
+description: >
+  Match how tightly you instruct and supervise an agent to its demonstrated
+  competence on the specific task in the specific environment, not to its
+  general capability, and tighten again when the task or environment changes.
+sources:
+  - title: "High Output Management"
+    resource: "Andrew S. Grove (1983, 2015 ed.), ch. 12"
+---
+
+Grove argues there is no single best management style. The variable that
+decides which style works is the **task-relevant maturity (TRM)** of the one
+being directed: readiness to take responsibility plus training and
+experience, specific to the task at hand. The same worker can have high TRM on
+one job and low TRM on another. Grove's own example is a strong sales manager
+moved to run a factory unit, whose output collapsed because general competence
+was mistaken for competence on the new task. For agents the transfer is
+direct: a model that is reliable on one kind of task in one repository has not
+shown that it is reliable on a different task, toolset or codebase.
+
+Grove's mapping from TRM to style:
+
+| TRM    | Effective style                                                    |
+| ------ | ------------------------------------------------------------------ |
+| low    | Structured and task-oriented: say what, when and how               |
+| medium | Two-way: explain reasoning, check understanding, support           |
+| high   | Minimal involvement: agree the objective, then monitor             |
+
+Applied to an agent, low TRM calls for detailed step instructions, a narrow
+tool surface and [approval gates](../harness/human-approval-gates.md) on
+consequential actions. High TRM calls for an objective with an agreed
+[completion criterion](../instructions/completion-criterion.md) and
+monitoring of the result. Grove's qualifiers carry over:
+
+- **Monitor at every level.** Monitoring is what separates delegating a task
+  from abdicating it. Even at high TRM the director watches closely enough to
+  avoid surprises.
+- **TRM drops when the environment changes.** A change of pace, a new kind of
+  problem or an abrupt change in the job lowers TRM, and the effective response
+  is to revert quickly to the structured what-when-how mode. Grove's sergeant
+  who monitors a quiet camp but gives direct orders when the camp is attacked
+  is the model. For an agent, leaving the conditions it has proven itself in
+  is the cue to tighten, which is the same trigger as
+  [autonomy bounded by the prepared envelope](../harness/envelope-bounded-autonomy.md).
+- **Structure moves inward, it does not disappear.** As supervision loosens,
+  the structure governing behaviour moves from external instruction to shared
+  operational values that the worker already holds. Grove makes that common
+  set of values the precondition for delegating at all. For an agent those
+  values have to be written down as standing instructions, which is how
+  [a repeated correction becomes a skill](../instructions/skill-as-repeated-correction.md).
+- **The customer must not pay the tuition.** Letting a learner make mistakes
+  on real customers' work is "absolutely wrong" to Grove: the supervisor owns
+  the teaching. Raise an agent's TRM on work whose failures you catch, not on
+  output that ships unchecked.
+- **Judge the style as effective or not, never as nice or not.** Grove warns
+  that managers adopt the structured mode too late because they see it as
+  unenlightened, and that personal preference pushes medium-TRM cases to
+  either micromanagement or neglect.
+
+Grove's reason to raise TRM fast is leverage: the high-TRM style costs the
+director the least time, so it frees attention for other work (see
+[managerial leverage](managerial-leverage.md)).
