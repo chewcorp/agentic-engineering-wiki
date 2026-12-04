@@ -13,6 +13,8 @@ sources:
     resource: "Limoncelli, Chalup and Hogan, Preface, ch. 2, 6 (confidence decay in unpractised safeguards, via a secondary summary)"
   - title: "When Agentic Executions Fail: AgentChaosBench"
     resource: "Zhang et al., arXiv 2608.14680, August 2026 (preprint) — https://arxiv.org/html/2608.14680"
+  - title: "Observability in the AI-Native Era"
+    resource: "Hilliary Lipsig, Andreas Grabner, Robert Rati, ch. 9 (Building trust in the AI: accuracy validation)"
 ---
 
 An agent that only acts during real incidents is tested only during real
@@ -47,6 +49,14 @@ Each run produces a labelled failure, which serves three purposes:
   [LLM SRE agent success varies by benchmark and fault class](llm-sre-agents-low-success.md).
 - It yields fault-free and faulty reference traces for
   [baseline comparison](known-good-baseline-comparison.md).
+
+A lighter version needs no fault injection at all. Lipsig, Grabner and Rati
+recommend regular dry runs in which the agent is prompted, in a sandbox,
+with a synthetic incident (a pod that fails to start plus the alert it
+fires) and asked which runbook applies and what the cause is, with its
+answer checked automatically against the expected runbook and cause. This
+exercises the diagnosis path between real incidents at the cost of a
+prompt.
 
 Run each drill from a clean starting state, as with any
 [isolated eval environment](eval-environment-isolation.md), so one drill's

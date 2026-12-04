@@ -13,6 +13,8 @@ sources:
     resource: "AI Engineering (Chip Huyen), ch. 4"
   - title: "LLM-Based Agentic Systems for Software Engineering: Challenges and Opportunities"
     resource: "Tang & Runkler (2024), sec. 4"
+  - title: "Observability in the AI-Native Era"
+    resource: "Hilliary Lipsig, Andreas Grabner, Robert Rati, ch. 2 (Choosing a language model; What can and will go wrong)"
 ---
 
 Using an LLM is not just "send prompt, get completion" — which model to send
@@ -69,6 +71,16 @@ This is the task-level version of the same tradeoff
 [model tiering](model-router.md) makes at the routing level: match the
 model's strength to what the task actually needs rather than defaulting every
 call to the most capable — and most expensive — option available.
+
+Bigger is not the default answer. Lipsig, Grabner and Rati report that the
+largest model brings no gain on a task that does not need its reasoning,
+and that purpose-built smaller variants beat larger general models at the
+task they were built for. Small language models are cheaper and faster but
+hallucinate more once a prompt leaves their training scope, so the choice
+is per use case: their example pairs a tuned small model with code review
+and a large model with parsing operational data. They also note where the
+real switching cost lies: swapping the model is easy, while the connectors
+and hosting around it are the hard part.
 
 In industrial software engineering agents, model selection divides across three distinct archetypes:
 - **Proprietary frontier models** offer upper-bound reasoning and instruction fidelity, but incur recurring per-token OPEX and require sending proprietary source code across third-party API endpoints.

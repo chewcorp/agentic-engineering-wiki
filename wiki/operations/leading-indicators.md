@@ -9,6 +9,8 @@ description: >
 sources:
   - title: "High Output Management"
     resource: "Andrew S. Grove (1983, 2015 ed.), ch. 2 (Indicators as a Key Tool, The Black Box, Controlling Future Output)"
+  - title: "AI Agents"
+    resource: "AI Agents (Koenigstein), ch. 7, Monitoring Your Agents (Table 7-2 and the monitoring-granularity sidebar)"
 ---
 
 Grove treats any production-like activity, administrative work included, as a
@@ -60,6 +62,16 @@ anxiety." Choose credible ones. Grove's forms:
 - **An archive.** Indicators kept systematically over time let you scan for
   unhealthy departures from the norm when something breaks, instead of
   researching in a hurry while the problem grows.
+
+For agents, behaviour leads failure. Koenigstein warns that "silent
+behavioral drift is often more dangerous than hard failures", because a
+drifting agent keeps returning answers that look fine. His monitoring table
+puts behaviour signals first: whether the agent keeps to its role and style
+constraints, whether its output stays schema-valid, and how it uses its
+tools. These show reasoning drift before a hard error does. Cost per run is
+the leading indicator for a runaway loop or a budget regression. Schema
+validity alone is a weak behaviour signal, because
+[schema-valid decisions can still diverge](../evaluation/schema-valid-decisions-can-diverge.md).
 
 ## Forecasting the workload
 

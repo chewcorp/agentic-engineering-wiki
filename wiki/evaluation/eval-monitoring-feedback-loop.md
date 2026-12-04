@@ -12,6 +12,10 @@ sources:
     resource: "Demystifying evals for AI agents (Anthropic), Evaluating research agents"
   - title: Observability Engineering
     resource: "Observability Engineering, 2nd ed. (Majors, Fong-Jones, Miranda), ch. 21"
+  - title: "AI Agents"
+    resource: "Nicole Koenigstein, ch. 8, Observing Agents in the Wild: Post-Deployment Evaluation"
+  - title: "Site Reliability Engineering: How Google Runs Production Systems, 2nd Edition"
+    resource: "Beyer, Jones, Leng, Huska, Petoff, Murphy (eds.), ch. 21 (Eliminating toil; Case study: AI Operator)"
 ---
 
 Offline evaluation and production monitoring have the same job: catching
@@ -31,6 +35,12 @@ as separate pre-deploy and post-deploy stages:
   the same class of failure is caught before the next deploy. Prune fixtures
   that no longer reflect real usage. This is the continuous form of
   [mining real usage for eval samples](eval-sample-sourcing.md).
+  Google's SRE book wires two such triggers into operating agents. When a
+  person reopens a ticket an agent resolved, the ticket enters evaluation,
+  which works out why the fix failed and retunes the playbook the agent ran.
+  And its AI Operator's evaluation framework compares the agent's actions on
+  past incidents with how human experts handled them ("golden data"), with an
+  LLM judge writing a critique and a suggested fix for each misdiagnosis.
 
 **Expect a drop on first contact.** A suite built before launch usually
 scores sharply lower once real traffic arrives. Generic public benchmarks
@@ -40,6 +50,34 @@ the suite against the history of past cases after every prompt, harness, or
 model change. That rerun is the main defence against the
 [silent model swaps and prompt edits](harness-drift-awareness.md) that change
 behaviour without a code diff.
+
+**Collect the signals that become cases.** Koenigstein's point is that
+before deployment you control the variables and after it they control you,
+so the loop depends on collecting the right production signals. Her list,
+read for what each feeds back:
+
+- **Latency and token cost**, broken down by model call, workflow step,
+  session and user, which expose slow tools and runaway loops (the case for
+  a [session budget circuit breaker](../harness/session-budget-circuit-breaker.md)).
+- **Tool-usage patterns**: frequency, order and appropriateness of calls,
+  because many failures arise in the tool interaction rather than the final
+  answer.
+- **Execution traces** across the agent runtime, tool servers and external
+  APIs, which locate the failing step.
+- **Sessions**, grouping traces into multi-turn flows, which reveal intent
+  drift, repeated clarification loops, failed escalations and mid-session
+  goal changes that no single trace shows.
+- **User segments**, since new users need more clarification and experts hit
+  more edge cases; segmenting shows who experiences the failures and keeps
+  the eval set representative.
+- **User feedback and expert annotation**, alongside the
+  [implicit signals](implicit-user-signals-as-failure-proxies.md) users give
+  without rating anything; structured labels from
+  subject-matter experts become the highest-quality eval cases.
+
+The same production record is the baseline for any change: before shipping
+a new model, prompt or architecture, check that it performs at least as
+reliably as the current release on what production has shown.
 
 **Change failure rate (CFR) tells you whether the loop works.** CFR is the
 share of deploys that need a fix or a rollback. Not knowing your CFR is itself
