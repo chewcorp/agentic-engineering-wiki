@@ -11,7 +11,22 @@ sources:
     resource: "Prompt Engineering for LLMs (Berryman), ch. 8"
   - title: "AI Agents"
     resource: "AI Agents (Koenigstein), ch. 2, Surprised You're Joking, AI Agent: Designing Human-in-the-Loop Workflows"
+  - title: "A deep dive into OpenAI dots"
+    resource: "Flavio Copes, § Permissions, approvals and Custom Rules; Review, pause and stop"
 ---
+
+A product built on this pattern, described by Copes, gives each kind of action one of
+four rule levels: take the action without asking, take it when the person asks,
+ask before taking it, or hand the step to the person. A director can set the level
+per action type, so that drafting a reply runs under "ask", opening a draft pull
+request under "when you say so", and merging one or deleting shared files under
+"hand off". The same source makes a second point about approvals. An approval
+covers what was actually shown: approving one message is not standing permission to
+contact people, and an approved recurring action covers one channel, one kind of
+message and one time. Anything outside that scope needs a fresh decision. Staged
+approval of compound commands, in [staged command approval](../security/staged-command-approval.md),
+applies the same idea to command structure. This is a reported product design,
+not a measured result.
 
 Humans need not be fully absent from an [LLM agent](../llm-agent.md). They can
 provide a high-level plan the agent expands

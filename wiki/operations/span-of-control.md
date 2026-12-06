@@ -8,6 +8,8 @@ description: >
 sources:
   - title: "High Output Management"
     resource: "Andrew S. Grove (1983, 2015 ed.), ch. 3 (Speeding Up the Line; Built-In Leverage: How Many Subordinates Should You Have)"
+  - title: "Intelligent AI Delegation"
+    resource: "Tomašev, Franklin, Osindero (Google DeepMind), arXiv:2602.11865, §2.3 Delegation in Human Organizations (Span of control)"
 ---
 
 Grove treats the number of people reporting to a manager as built-in
@@ -47,3 +49,13 @@ Grove adds loading rules from the factory:
   spread the set-up cost. Reviews held on a
   [scheduled cadence](scheduled-review-cadence.md) are where that batching
   happens.
+
+The right fan-out also depends on what is at stake. The framework's treatment of
+span of control, borrowed from human organisations, says the optimum is set by
+the goal and the domain, and by how a director trades cost against reliability.
+Sensitive, critical work may need more accurate oversight, and a higher cost for
+it, while routine, less consequential work can accept a looser watch at the
+expense of granularity. The same limit applies to a central agent that coordinates
+others, which the framework notes can face latency and computational bottlenecks.
+This is a conceptual argument with no measured thresholds.
+

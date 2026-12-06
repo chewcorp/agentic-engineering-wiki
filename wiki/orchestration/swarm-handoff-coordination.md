@@ -7,6 +7,8 @@ evidence: moderate
 sources:
   - title: "AI Agents"
     resource: "AI Agents (Koenigstein), ch. 2, Developing a Swarm of Agents; Table 2-4"
+  - title: "Intelligent AI Delegation"
+    resource: "Tomašev, Franklin, Osindero (Google DeepMind), arXiv:2602.11865, §4.4 Adaptive Coordination (Market stability)"
 ---
 
 A swarm has no central router. Each agent holds a handoff tool that transfers
@@ -35,3 +37,15 @@ a bound two agents can pass work back and forth, which the
 [closed-loop critique failure modes](closed-loop-critique-failure-modes.md) note
 describes. Compare this with [supervisor routing](supervisor-routing.md), where
 one agent makes every routing decision.
+
+Re-routing after a trigger can itself become a fault. The framework observes that
+re-allocation can oscillate, with a task passed between delegates that are only
+marginally qualified, or cascade, when one failure sets off a chain of
+re-allocations that uses up the fleet. Its countermeasures are a cooldown before a
+task can be re-bid, damping in the scores that drive re-allocation, and a rising
+cost for frequent re-delegation. These are market mechanisms in the source, but
+the same concern applies to a plain handoff rule. A director who re-routes on every
+failure needs a limit on how often a task may move, and [re-allocation
+triggers](../operations/reallocation-triggers.md) are where that limit belongs.
+The source is a conceptual preprint that does not measure these effects.
+

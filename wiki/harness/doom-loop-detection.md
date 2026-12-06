@@ -11,6 +11,8 @@ sources:
     resource: "Viv Trivedy, LangChain, 17 Feb 2026, LoopDetectionMiddleware — https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering"
   - title: "Basic agent loop"
     resource: "Meta Model API cookbook, Agent Patterns, undated (retrieved 3 Oct 2026) — https://dev.meta.ai/docs/cookbook/basic-agent-loop"
+  - title: "From Capabilities to Responsibilities: Designing contract-bound AI agents for high-stakes execution"
+    resource: "Artur Huk, O'Reilly Radar, § The engineering pillars of an ROA (Pillar 4)"
 ---
 
 Agents get stuck. A model that has settled on a wrong idea will edit the same
@@ -39,6 +41,16 @@ re-plan, an escalation, or a hand-off to a different worker. Browser agents
 show a specific case, the [blind scroll loop](blind-scroll-loop.md), and
 workflows that cycle between generation and repair have their own version in
 [cyclic workflow repair loops](../orchestration/cyclic-workflow-repair-loops.md).
+
+Rejected proposals form a loop of their own. Huk's design describes an
+"infinite rejection loop", in which an agent resubmits an intent the runtime
+has already refused, because the rejection never reaches its next decision.
+The fix is to record each rejection and carry it into the next cycle, so the
+agent's later proposals are conditioned on what was refused. This is the
+"decision amnesia" the source warns about. The mechanism resembles the verbal
+lessons in [Reflexion](../orchestration/reflexion.md), applied to validation
+outcomes. It is an inference from one practitioner design, not a measured
+result.
 
 Loops are often a symptom of poor feedback: if a failure comes back as silence
 or an opaque code, retrying is the agent's only move. Better

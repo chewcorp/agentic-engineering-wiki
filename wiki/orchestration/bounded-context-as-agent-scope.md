@@ -13,6 +13,8 @@ sources:
     resource: "Vlad Khononov, ch. 3 (Bounded Contexts)"
   - title: "Domain-Driven Design Distilled"
     resource: "Vaughn Vernon, ch. 2 (Strategic Design with Bounded Contexts and the Ubiquitous Language); ch. 3 (Strategic Design with Subdomains)"
+  - title: "From Capabilities to Responsibilities: Designing contract-bound AI agents for high-stakes execution"
+    resource: "Artur Huk, O'Reilly Radar, § The engineering pillars of an ROA (Pillar 1: Responsibility contract, second-order effect)"
 ---
 
 Evans observes that a model only means something inside a context: the set
@@ -34,6 +36,15 @@ becomes the place where one model's terms are converted into the other's.
 Evans's rule of one team per bounded context carries over as one owning
 agent per context's state, which is the same discipline as [single-threaded
 writes](single-threaded-writes.md).
+
+A scope can also be enforced rather than suggested. In Huk's design the agent's
+role is declared in its authority contract, and the context assembler supplies
+only the signals that the role's dimensions cover, so the agent's working
+context is narrowed deterministically before each call. Huk's argument is that
+this is an architectural matter as well as a governance one: a context limited
+to one domain is smaller and easier to reason over than an open-ended one. The
+source gives no measurement of that effect, so the claim is a design argument
+rather than a finding ([authority separate from objective](../operations/authority-separate-from-objective.md)).
 
 ## What goes wrong without a boundary
 

@@ -10,6 +10,8 @@ evidence: moderate
 sources:
   - title: "pi-durable README"
     resource: "Earendil, earendil-works/pi repository, §Child Tasks and §Abort and Subagents — https://github.com/earendil-works/pi/blob/main/packages/durable/README.md"
+  - title: "A deep dive into OpenAI dots"
+    resource: "Flavio Copes, § Permissions, approvals and Custom Rules; Review, pause and stop"
 ---
 
 An agent that spawns sub-agents or parallel probes has to answer some awkward
@@ -35,6 +37,18 @@ The README's examples include a checkout task owning four payments under
 
 This is author documentation of an experimental package, without independent
 evaluation.
+
+Stopping and undoing are separate operations. Copes reports the controls of a
+personal agent product: pausing the main task does not necessarily stop delegated
+tasks or cancel scheduled runs, so each of those has to be stopped where it lives.
+He also reports that stopping does not undo completed actions. An agent can be
+asked to revert a document edit or recall an email, but some actions cannot be
+undone at all. A stop control should therefore be designed to reach every running
+child and every scheduled run, and the director should assume that finished effects
+stay finished unless a compensating action was designed in advance, as
+[reversible agent actions](../harness/reversible-agent-actions.md) describes. This is
+a single product's documentation, read as an operational warning rather than a
+measured property.
 
 The structure suggests natural mappings, offered as design rather than sourced
 result: a diagnosis as a parent task with child probe tasks under

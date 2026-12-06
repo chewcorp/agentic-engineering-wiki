@@ -18,6 +18,8 @@ sources:
     resource: "OpenAI Codex docs (--output-schema) — https://learn.chatgpt.com/docs/non-interactive-mode"
   - title: "Alert fatigue copilot"
     resource: "Meta Model API cookbook, Agent Patterns, undated (retrieved 3 Oct 2026) — https://dev.meta.ai/docs/cookbook/alert-fatigue-copilot"
+  - title: "From Capabilities to Responsibilities: Designing contract-bound AI agents for high-stakes execution"
+    resource: "Artur Huk, O'Reilly Radar, § The engineering pillars of an ROA (Pillars 3 and 5)"
 ---
 
 Giving a large language model (LLM) a shell or a write-capable API to change a
@@ -54,6 +56,17 @@ logs ([logs are untrusted input](../security/logs-are-untrusted-input.md)). It
 also fits the advice to keep control flow in ordinary code and use LLM steps
 only at chosen points
 ([start simple and own the control flow](../orchestration/start-simple-own-control-flow.md)).
+
+Huk's contract-bound design adds a split inside the proposal. A structured
+policy part holds the execution-relevant fields, which the runtime validates
+deterministically. A narrative part explains the situation for a human
+auditor and is never parsed for execution logic. Only the typed fields bind;
+a justification and a self-reported confidence are observability metadata used
+for audit and escalation, and neither widens what the proposal may do
+([confidence is not authority](../operations/confidence-is-not-authority.md)).
+The runtime rejects a proposal that asks for an authority the contract lacks,
+even when the model's prose is persuasive. The source is one practitioner
+design, without measured results.
 
 The evidence is moderate: the operator pattern is primary, while the injection
 numbers come from one preprint.

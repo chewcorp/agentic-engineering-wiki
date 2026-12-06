@@ -17,6 +17,8 @@ sources:
     resource: "Zhang et al., arXiv 2606.09498, June 2026 (preprint), safety constraints — https://arxiv.org/html/2606.09498v1"
   - title: "Audit and resume agent sessions"
     resource: "Meta Model API cookbook, Building with Muse Code, undated (retrieved 3 Oct 2026), export and redaction — https://dev.meta.ai/docs/cookbook/audit-agent-sessions"
+  - title: "From Capabilities to Responsibilities: Designing contract-bound AI agents for high-stakes execution"
+    resource: "Artur Huk, O'Reilly Radar, § The engineering pillars of an ROA (Pillars 3 and 5)"
 ---
 
 Automated remediation that cannot account for itself erodes trust quickly. When
@@ -64,6 +66,18 @@ This keeps the record consistent with
 [keeping credentials outside the sandbox](../security/credentials-outside-the-sandbox.md):
 the agent never sees a raw credential, so the trace of what it saw holds none
 either.
+
+A single decision identifier can tie the record together. In Huk's design each
+proposal carries an identifier that links the exact context snapshot the agent
+reasoned against, the outcome of validation against the contract, and the
+execution receipt. Because the three are joined by that key, a question such as
+"why did the agent do this, against what state" can be answered with an
+ordinary relational query rather than by reading log text. Huk also describes a
+higher-assurance form, in which the record is cryptographically signed so that
+an independent party can verify it without trusting mutable logs. That is a
+design direction in the source, not a tested practice here. The source treats
+the same records as the basis for spotting slow drift across a fleet before it
+compounds, which is an aim rather than a measured result.
 
 The same record lets operators ask the agent what it is doing, why, and what it
 will do next, which is the standard defence against people losing track of what
