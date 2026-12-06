@@ -7,6 +7,8 @@ evidence: weak
 sources:
   - title: "Intelligent AI Delegation"
     resource: "Tomašev, Franklin, Osindero (Google DeepMind), arXiv:2602.11865, §2.2 Aspects of Delegation (Task characteristics)"
+  - title: "Team Topologies, Second Edition"
+    resource: "Matthew Skelton, Manuel Pais, ch. 3 (Team-first thinking: classifying each domain as simple, complicated or complex; a complex domain should not share a team with other domains)"
 ---
 
 Whether a task suits delegation to an agent depends on the task as much as on the

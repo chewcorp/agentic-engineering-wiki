@@ -10,6 +10,10 @@ sources:
     resource: "Andrew S. Grove (1983, 2015 ed.), ch. 3 (Speeding Up the Line; Built-In Leverage: How Many Subordinates Should You Have)"
   - title: "Intelligent AI Delegation"
     resource: "Tomašev, Franklin, Osindero (Google DeepMind), arXiv:2602.11865, §2.3 Delegation in Human Organizations (Span of control)"
+  - title: "SDAD: Spec-Driven Agentic Development for the AI-Native SDLC"
+    resource: "Vu Hung Nguyen, Thanh Nguyen, ch. 7 (The Metamorphosis of Agile: human accountability; AI supervisor roles)"
+  - title: "Intelligent AI Delegation"
+    resource: "Tomašev, Franklin, Osindero (Google DeepMind), arXiv:2602.11865, §3 Previous Work on Delegation (human-in-the-loop: verification load as a scalability bottleneck)"
 ---
 
 Grove treats the number of people reporting to a manager as built-in
@@ -59,3 +63,29 @@ expense of granularity. The same limit applies to a central agent that coordinat
 others, which the framework notes can face latency and computational bottlenecks.
 This is a conceptual argument with no measured thresholds.
 
+
+## Unreviewed output is a queue the span must absorb
+
+A source on agile practice for agent-driven development (SDAD, ch. 7) calls the
+backlog of generated work that nobody has checked "prompt-review debt", and it
+expects human supervisory roles to form around that debt when most
+implementation is done by agents. The prediction is the source's, and it is not
+measured. The span rule gives a way to watch the same thing as a number: the
+unreviewed outputs waiting for the director, and how old they are. When the
+queue grows week on week, the span is wider than the review time the director
+has, whatever the number of streams on paper. The fix is to narrow the span, or
+to set an explicit intake rate for the queue, not to hope the backlog clears
+itself.
+
+Adding a reviewing agent does not, by itself, remove the debt. A reviewer that
+shares the generator's blind spots adds output to review without adding an
+independent check, which is the reason for keeping the
+[generator and evaluator separate](../evaluation/separate-generator-from-evaluator.md).
+
+The review time per stream also rises with what the reviewer must read. The
+framework's survey of human-in-the-loop work says that the cognitive load of
+verifying long reasoning traces and managing context switches impedes reliable
+error detection, so human expertise becomes the scaling bottleneck. A stream with
+long traces, or one that a reviewer must keep switching into, costs more span
+than its count suggests. That is the source's observation from its survey, not a
+measurement.

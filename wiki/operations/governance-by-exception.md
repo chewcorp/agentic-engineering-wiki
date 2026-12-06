@@ -9,6 +9,8 @@ sources:
     resource: "Artur Huk, O'Reilly Radar, § Human-Over-The-Loop—autonomy at scale"
   - title: "From Capabilities to Responsibilities: Designing contract-bound AI agents for high-stakes execution"
     resource: "Artur Huk, O'Reilly Radar, § Human-in-the-Loop becomes an operational bottleneck (alert fatigue)"
+  - title: "Management 3.0: Leading Agile Developers, Developing Agile Leaders"
+    resource: "Jurgen Appelo, ch. 15 (Align Constraints: the three responsibilities of develop, protect and direct; a system self-organises only within a boundary)"
 ---
 
 A human-in-the-loop design puts a person in front of every proposal. Its
@@ -74,3 +76,27 @@ cost of failure.
 The evidence is one practitioner design proposal, which describes an
 architecture without reporting measured results. Treat the scaling argument as
 a reasoned claim about the design, not an observed outcome.
+
+## The director's three jobs
+
+Appelo gives a director three responsibilities for a self-organising group, and
+they describe the design work that governance by exception consists of. The first
+is to **develop** the system: get the group going, which needs little more than a
+boundary and a purpose, since any group with both will organise itself. The second
+is to **protect** it, with basic controls over the people in it and the shared
+resources it uses, so that it is treated fairly and cannot consume what others
+need. The third is to **direct** it, by setting the boundaries and constraints
+that shape what emerges. Appelo's argument is that a self-organising system can
+organise only within a boundary, and that the way a manager draws the boundary
+strongly influences what the system becomes. He puts it as "managers are
+manipulators of the system, not the people". This is the wiki's application to
+agents, not a claim the book makes about them.
+
+On this reading, the contract in this note is the boundary, and the three jobs map
+onto it. Developing a fleet is writing the first contract that lets units start.
+Protecting it is the controls on shared pools and on what any unit may change, as
+[shared resource commons](shared-resource-commons.md) describes. Directing it is
+revising the contract as the work shows where the boundary is wrong, which is the
+repeated-override signal described above. A director who finds that the fleet
+behaves badly should first ask whether the boundary permits the behaviour, rather
+than correcting each run by hand.

@@ -9,6 +9,10 @@ description: >
 sources:
   - title: "High Output Management"
     resource: "Andrew S. Grove (1983, 2015 ed.), ch. 6 (Management by Objectives: The Planning Process Applied to Daily Work)"
+  - title: "Turn the Ship Around!"
+    resource: "L. David Marquet, ch. 25 (\"Begin with the end in mind\": asking how the goal would be known, and cascading goals)"
+  - title: "Leadership is Language"
+    resource: "L. David Marquet, ch. 10 (the red-blue operating system: goals impede learning; a met goal gives permission to stop; goals reduce the variability needed to test options)"
 ---
 
 Grove presents management by objectives as the
@@ -34,6 +38,13 @@ an agent:
   [completion criterion](../instructions/completion-criterion.md), and a
   harness can hold the agent to it with
   [pinned acceptance checks](../harness/pinned-goal-acceptance-checks.md).
+- **Ask "how would we know?"** Marquet's test for a vague objective such as
+  "do better at compliance" is to ask how the director would know it had been
+  met, and how many there were last time. Where no one can answer, the
+  measuring system does not exist yet. For an agent objective the answer should
+  name a check the run can be scored on, and if none exists, building that check
+  comes before assigning the objective, as
+  [delegate only verifiable units](delegate-only-verifiable-units.md) requires.
 - **Short period.** The system exists to give feedback on the task at hand,
   and feedback works only soon after the activity it measures. If planning
   is yearly, Grove runs objectives at least quarterly, perhaps monthly. For
@@ -62,3 +73,27 @@ Grove's qualifiers:
 - **It cannot be run mechanically.** Setting the hierarchy of objectives and
   key results and using them to guide daily work takes judgment and common
   sense.
+
+## Goals as hypotheses with an expiry
+
+Marquet's counterpoint to goal-setting is worth keeping in view. He argues
+that goals cap performance: once a goal is met, people have permission to stop,
+and a goal narrows the variation that testing better options needs. He cites a
+study in which surge pricing led drivers to work less, since the daily income
+they wanted was reached sooner on high-payout days, and he names companies whose
+goals ("be better at selling film cameras", "be better at renting DVDs") kept
+them to the business they had. His remedy is to state a strategy as a hypothesis
+with an expiry date ("we believe this approach will produce that result, and we
+will review it by this date"), to set learning goals alongside performance goals,
+and to let the people doing the work set the goals they will be measured against.
+These claims concern people in organisations. The application to agents below is
+ours.
+
+For a fleet, a key result pinned as a hard target can be met by a shortcut the
+director did not intend, when the shortcut is the cheapest route to the number. A
+stated target can therefore narrow the search that would find a better method,
+which is the cap Marquet describes. Two adjustments follow. Treat each key result
+as a hypothesis with a review date, and ask at the review whether it still points
+at the purpose. Where the director can, let the delegate propose the measure, and
+pair each key result with a counter-indicator so that meeting it is never the only
+thing watched, as [leading indicators](leading-indicators.md) requires.
