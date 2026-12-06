@@ -12,6 +12,8 @@ sources:
     resource: "Beyer, Jones, Leng, Huska, Petoff, Murphy (eds.), ch. 21 (The Safety and Reliability of AI Solutions; Continuous Preparedness)"
   - title: "Observability in the AI-Native Era"
     resource: "Lipsig, Grabner and Rati, ch. 8 (Use case: AI and GitOps)"
+  - title: "Intelligent AI Delegation"
+    resource: "Tomašev, Franklin, Osindero (Google DeepMind), arXiv:2602.11865, §2.3 Delegation in Human Organizations (Trust calibration)"
 ---
 
 Grove argues there is no single best management style. The variable that
@@ -48,6 +50,22 @@ monitoring of the result. Grove's qualifiers carry over:
   is the model. For an agent, leaving the conditions it has proven itself in
   is the cue to tighten, which is the same trigger as
   [autonomy bounded by the prepared envelope](../harness/envelope-bounded-autonomy.md).
+- **Establish it on a narrow first job.** Competence on a task is shown by
+  doing the task, not by a general claim about the model. A practical way to
+  find an agent's level is a read-only first job with a checkable result: the
+  director sets one bounded task, checks the output against an independent
+  source, corrects what is wrong, and only then widens the job. Copes runs
+  this with a personal agent, checking its summary of a feed against the feed
+  itself before granting access to email or code. He reports one run, so the
+  sequence is a practice to test rather than a measured result.
+- **Trust must be recalibrated, and it breaks easily.** The framework's term is
+  trust calibration: the director's trust should match the delegate's true
+  capabilities, which requires an accurate model of what the agent can do. It
+  also notes that trust in automation is fragile and is quickly withdrawn after
+  an unanticipated error, and that current models tend to be overconfident even
+  when wrong. After a surprising failure the director should re-measure the
+  agent on the task rather than restore its earlier latitude. The source offers
+  this as a general observation, not a measured result.
 - **Structure moves inward, it does not disappear.** As supervision loosens,
   the structure governing behaviour moves from external instruction to shared
   operational values that the worker already holds. Grove makes that common

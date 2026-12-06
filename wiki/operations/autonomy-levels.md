@@ -10,6 +10,8 @@ description: >
 sources:
   - title: "Site Reliability Engineering: How Google Runs Production Systems, 2nd Edition"
     resource: "Beyer, Jones, Leng, Huska, Petoff, Murphy (eds.), ch. 21 (Emergent Reliability: The Path to Autonomy, Table 21-1; Case study: AI Operator)"
+  - title: "A deep dive into OpenAI dots"
+    resource: "Flavio Copes, § Where to start; How I would use a dot"
 ---
 
 Google's SRE book treats agent autonomy as a maturity model, "not a binary
@@ -65,6 +67,16 @@ and a history of successful operation at the current level. For the AI
 Operator, L3 required validation in a dedicated evaluation framework, a very
 high success rate and an excellent safety record during L2. An [agent error
 budget](agent-error-budget.md) gives the matching rule for moving back down.
+
+A personal user's version of the same gate is a plain ladder. Copes, describing
+his own use of a personal agent, suggests giving it one responsibility at a
+time, connecting only the apps that responsibility needs, and asking it to draft
+rather than act. After a few days of reading its drafts, a schedule is added,
+and only then a standing rule lets it act without asking. He keeps the final
+step for himself: "the send button stays mine," and anything involving money,
+student data or course access stays with him. The ladder is a single user's
+practice, reported in a blog, and shows the same shape as the formal promotion
+above at a much smaller scale.
 
 **Not every agent should reach L4.** Risk rises sharply with each level. The
 book chooses a target level by the system's criticality, the organisation's

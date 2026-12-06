@@ -20,6 +20,8 @@ sources:
     resource: "Beyer, Jones, Leng, Huska, Petoff, Murphy (eds.), ch. 21 (The Safety and Reliability of AI Solutions; Continuous Preparedness)"
   - title: "Observability in the AI-Native Era"
     resource: "Lipsig, Grabner and Rati, ch. 8 (Use case: AI and GitOps; How to approach auto scaling)"
+  - title: "From Capabilities to Responsibilities: Designing contract-bound AI agents for high-stakes execution"
+    resource: "Artur Huk, O'Reilly Radar, § Human-Over-The-Loop—autonomy at scale (Escalation Triggers)"
 ---
 
 An autonomous agent that acts on live systems will meet situations nobody
@@ -56,6 +58,12 @@ one. Three conditions route the incident to a human or a more capable worker
 as a named runbook step: an unmatched diagnosis, an exceeded retry or failure
 threshold, or an action above a risk line. Low agent success rates argue for
 keeping the envelope narrow.
+
+Silence can be a trigger as well. One practitioner design proposal escalates
+when an agent emits no decision within a configured inactivity window, so a
+stalled run reaches a person instead of holding a workflow open. Its
+confidence-threshold trigger is treated there as a heuristic, not as a
+measure of what the agent knows ([confidence is not authority](../operations/confidence-is-not-authority.md)).
 
 HolmesGPT, as described in *Observability in the AI-Native Era*, makes the
 catalogue concrete. Each runbook is a YAML file with a match condition (for

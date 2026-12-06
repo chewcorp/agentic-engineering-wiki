@@ -7,6 +7,8 @@ evidence: moderate
 sources:
   - title: "AI Agents"
     resource: "AI Agents (Koenigstein), ch. 6, governed_call and BudgetTracker (Examples 6-2 and 6-3); HITL via LangGraph interrupts (Example 6-4)"
+  - title: "From Capabilities to Responsibilities: Designing contract-bound AI agents for high-stakes execution"
+    resource: "Artur Huk, O'Reilly Radar, § Wrapping, not replacing: The role of existing frameworks (Fig. 4)"
 ---
 
 The book's governance design makes one function the only path by which an MCP
@@ -31,6 +33,17 @@ approval node blocks requests that break a hard constraint before asking a
 person, passes allowed tools straight through, and interrupts only for restricted
 tools, with the agent's rationale in the payload so the approver can decide on
 something concrete. Interrupts are described in [human approval gates](../harness/human-approval-gates.md).
+
+A practical way to close the other paths is to remove them from the toolbox.
+Huk describes wrapping an existing agent framework, which keeps the framework's
+reasoning and orchestration, while the state-changing tools are taken out of
+the agent's tool list. The agent is left with one tool that emits a structured
+proposal, and the wrapper forwards that proposal across the boundary to the
+enforcement layer. A tool that is absent cannot be called through any route, so
+the chokepoint needs no coverage argument for it. The trade is that the agent's
+capabilities are only as broad as the proposal schema, which is the design
+choice [narrow action verbs](../harness/narrow-action-verb-set.md) also makes.
+The source is one practitioner design, without measured results.
 
 A chokepoint is only as strong as its coverage. Any path to a tool that does not
 pass through it escapes every check, so the single entry point is itself a design
