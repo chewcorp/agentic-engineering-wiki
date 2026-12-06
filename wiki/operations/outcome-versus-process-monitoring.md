@@ -7,6 +7,8 @@ evidence: weak
 sources:
   - title: "Intelligent AI Delegation"
     resource: "Tomašev, Franklin, Osindero (Google DeepMind), arXiv:2602.11865, §4.5 Monitoring, Table 2 (Target axis)"
+  - title: "Intelligent AI Delegation"
+    resource: "Tomašev, Franklin, Osindero (Google DeepMind), arXiv:2602.11865, §6.1 Towards Delegation-centred Protocols (monitoring stream with granularity levels)"
 ---
 
 Monitoring a delegated task can look at two things. Outcome-level monitoring
@@ -55,3 +57,17 @@ service has agreed to spend.
 The source is a conceptual taxonomy in a preprint. It reports no measurements of
 which depth catches more failures, so the rule of thumb above is a reasoned
 design choice, not a finding.
+
+## Choose how much of the process to see
+
+The framework's proposed monitoring stream for an agent protocol offers graded
+levels of visibility: operational status only, then high-level plan updates, then
+the reasoning trace, then the full internal state. An overseer subscribes to the
+level it needs, and the authors note that the level also controls how much
+oversight load the overseer takes on. The proposal is illustrative and was not
+tested, but the design choice it names is useful for a director. Set the depth of
+the process view per task, and make the depth an explicit setting rather than an
+accident of what the harness happens to log. Status for routine work, plan updates
+for anything with a checkpoint, and the trace only where a failure must be explained,
+since a trace is the most expensive view to read and, as noted above, the least
+reliable record of what the agent did.

@@ -7,6 +7,8 @@ evidence: weak
 sources:
   - title: "From Capabilities to Responsibilities: Designing contract-bound AI agents for high-stakes execution"
     resource: "Artur Huk, O'Reilly Radar, § Human-Over-The-Loop—autonomy at scale (Escalation Budget)"
+  - title: "Turn the Ship Around!"
+    resource: "L. David Marquet, ch. 10 (\"I have some questions\": making a pause possible; consequences of penalising a call for a pause)"
 ---
 
 Escalation sends a decision to a person, and a person's review time is the
@@ -38,6 +40,15 @@ an hour is either working outside its envelope or running under a contract
 that does not fit the work, and both call for a change to the contract
 ([governance by exception](governance-by-exception.md)) rather than a larger
 budget.
+
+A budget can also teach the agent the wrong lesson. Marquet found that a crew
+that was penalised for calling a pause stopped calling them, even when a problem
+was building, so calling a pause became a cost to avoid. An agent that is close
+to its allowance faces the same pressure and may hold back a real doubt to save
+an escalation. The design should therefore keep the path for an urgent doubt
+open outside the budget, so that a safety question is never traded against the
+agent's remaining allowance, and should treat an agent that goes quiet near the
+limit as a case to check, not as a success.
 
 Two design consequences follow, and the source does not settle either.
 Suspending the agent stops all its work, including work that a risk line

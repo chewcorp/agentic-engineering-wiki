@@ -11,6 +11,8 @@ sources:
     resource: "Andrew S. Grove (1983, 2015 ed.), ch. 16"
   - title: "Observability in the AI-Native Era"
     resource: "Hilliary Lipsig, Andreas Grabner, Robert Rati, ch. 6 (framing the agent as apprentice)"
+  - title: "Turn the Ship Around!"
+    resource: "L. David Marquet, ch. 19 (continually and consistently repeat the message)"
 ---
 
 Grove argues that managers should train their own people rather than leave it
@@ -60,6 +62,17 @@ that should make it stop and escalate, which is the trigger
 [autonomy bounded by the prepared envelope](../harness/envelope-bounded-autonomy.md)
 depends on.
 
+## Repeat the message until the work shows it
+
+Marquet's crew had been told the new way of working many times and still acted on
+the old one, because they pictured the new practice as a description of something
+they already knew. For an agent the test is what its output shows, not whether the
+instruction was read. If the agent keeps reproducing an old pattern, such as a
+convention the codebase used to have, the message has not landed, and the fix is
+to state it again in the standing material and to correct the existing examples the
+agent copies, rather than to assume it was understood once. Marquet's own reminder
+was a poster that repeated one instruction in every frame. For agents, that repetition
+belongs in the standing instructions, where every run reads it.
 ## How to start
 
 Grove's steps that transfer:

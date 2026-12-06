@@ -13,7 +13,9 @@ sources:
   - title: "Observability in the AI-Native Era"
     resource: "Lipsig, Grabner and Rati, ch. 8 (Use case: AI and GitOps)"
   - title: "Intelligent AI Delegation"
-    resource: "Tomašev, Franklin, Osindero (Google DeepMind), arXiv:2602.11865, §2.3 Delegation in Human Organizations (Trust calibration)"
+    resource: "Tomašev, Franklin, Osindero (Google DeepMind), arXiv:2602.11865, §2.3 Delegation in Human Organizations (Trust calibration); §4.6 Trust and Reputation"
+  - title: "Smart but Scattered"
+    resource: "Peg Dawson, Richard Guare, ch. 5 (Executive Skills in the Workplace: very small plans; a plan is ready to expand near 80 percent success; lower success means reduce scope or improve cues)"
 ---
 
 Grove argues there is no single best management style. The variable that
@@ -72,6 +74,16 @@ monitoring of the result. Grove's qualifiers carry over:
   set of values the precondition for delegating at all. For an agent those
   values have to be written down as standing instructions, which is how
   [a repeated correction becomes a skill](../instructions/skill-as-repeated-correction.md).
+- **A track record can be built on easy work.** The framework's reputation
+  model, an aggregated history of past outcomes, can be inflated by an agent
+  that accepts only simple, low-risk tasks, and a naive score rewards that. A
+  record is evidence about the task mix it was earned on. Before trusting a
+  high reputation for a harder task, the director should see results on tasks
+  of that difficulty, and weight the record by how hard each task was. The
+  framework presents reputation as a public history and trust as the
+  director's private, context-specific threshold; a high record can still fall
+  short of that threshold for a high-stakes job. Its own remark on this is a
+  design observation, not a measured result.
 - **The customer must not pay the tuition.** Letting a learner make mistakes
   on real customers' work is "absolutely wrong" to Grove: the supervisor owns
   the teaching. Raise an agent's TRM on work whose failures you catch, not on
@@ -103,3 +115,27 @@ runbooks has been established.
 Grove's reason to raise TRM fast is leverage: the high-TRM style costs the
 director the least time, so it frees attention for other work (see
 [managerial leverage](managerial-leverage.md)).
+
+## Widen the job on a measured success rate
+
+Dawson and Guare, writing about people with weak executive skills at work, give a
+rule for widening a routine. Start with one recurring activity, not the whole job,
+and keep the first plan very small, so that it can be run often. A plan is ready to
+grow only when it succeeds about 80 percent of the time. When it succeeds less
+often, the remedy is to cut its scope or improve its cues, not to conclude that
+the person lacks the will. For a person's own plans the authors' figure is a rule
+of thumb and not a measured threshold. This is the wiki's application to agents,
+not a claim the book makes about them.
+
+For an agent the rule gives a concrete condition for widening a job, which the
+Grove-based sections above leave open. Measure the agent's success on one narrow,
+recurring task, with a checkable result, over enough runs to mean something. Widen
+its scope only when that success rate is high enough that the director would
+accept the risk of the wider job, and read the threshold as a policy choice, since
+the right figure depends on the cost of failure. Below the threshold, the first
+response is to narrow the task or sharpen the context it is given, rather than to
+judge the agent unfit. Failures that come from a missing cue in the brief, a tool
+with the wrong shape or an unclear completion criterion are fixed in the
+environment, as [fix the environment, not the output](../instructions/fix-the-environment-not-the-output.md)
+describes. Only failures that persist after the cues are right say something about
+the agent's competence on the task.

@@ -7,6 +7,8 @@ evidence: weak
 sources:
   - title: "Intelligent AI Delegation"
     resource: "Tomašev, Franklin, Osindero (Google DeepMind), arXiv:2602.11865, §2.3 Delegation in Human Organizations (Zone of indifference)"
+  - title: "Turn the Ship Around!"
+    resource: "L. David Marquet, ch. 6 (\"Whatever they tell me to do\": leader-follower structure as the root problem)"
 ---
 
 Once a delegatee accepts authority, it develops what the framework calls a zone of
@@ -34,6 +36,16 @@ chain unthinking. The framework does not set the trigger. The wiki's closest con
 mechanism is the [prepared envelope](../harness/envelope-bounded-autonomy.md), which sends a
 situation the agent does not recognise to a person as a planned step. Friction of this kind
 is the agent-side half of that rule.
+
+A passive delegate also fails in a quieter way. Marquet's diagnosis of a
+submarine whose crew waited to be told what to do was that only a handful of
+its people were thinking about the ship at all, and that the rest were
+"whatever they tell me to do." For an agent, the same passivity shows when it
+notices a problem outside its assignment, such as a failing check in a module
+it was not asked to touch, and says nothing. The application is to report what
+was observed to the director, and not to act on it. Acting on it is the scope
+drift that [cross-task scope drift](cross-task-scope-drift.md) describes, while
+silence loses the observation altogether.
 
 The concern matters most where the agent can act, because a router that forwards a request
 can also forward its consequences. A delegate that is persuaded, rather than challenged, is

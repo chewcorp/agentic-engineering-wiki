@@ -7,6 +7,8 @@ evidence: weak
 sources:
   - title: "From Capabilities to Responsibilities: Designing contract-bound AI agents for high-stakes execution"
     resource: "Artur Huk, O'Reilly Radar, § The engineering pillars of an ROA (Pillar 1: Responsibility contract; Pillar 2: Mission)"
+  - title: "Turn the Ship Around!"
+    resource: "L. David Marquet, ch. 8 (\"Find the genetic code for control and rewrite it\": a one-word change to the regulation that named who signed; directed empowerment as a contradiction)"
 ---
 
 A delegation has two parts that are easy to blur. One is the authority the
@@ -49,3 +51,26 @@ different matter, covered by [pinned goals with acceptance checks](../harness/pi
 
 The evidence is one practitioner design proposal. It describes the separation
 without measuring whether it reduces misdirected work.
+
+## Move a decision by changing the contract
+
+A decision can be moved to a different owner in two ways. A director can ask the
+agent to take more initiative, or can change the contract that says who decides. The
+first is an exhortation and the second is a mechanism. Marquet's submarine had a
+formal rule that named the officer who signed a leave request, and that rule
+routed each request through a chain of people. The change that moved the decision
+down was a single word in the rule, the signatory changed from the executive officer
+to the chief of the boat. He called it the genetic code of the organisation, because
+the words in the rule governed what everyone did after it. Marquet's broader point is
+that telling people to take control, while the rules still said otherwise, was
+self-contradictory, and that practice outweighed rhetoric. He advises delegating a
+decision as far as is comfortable and then a little further, and the mechanism is the
+step that makes the delegation real. This is the wiki's application to agents, not a
+claim the book makes about them.
+
+For an agent, the decision owner is a field in the contract, and the contract is the
+place to change it. A prompt that says "use your judgment on the migration" moves
+nothing the runtime enforces, and the agent's authority is still the one the contract
+states. The change is versioned, reviewed and deployed, and the agent's behaviour
+changes because its boundary did. This keeps the rule that the agent cannot widen its
+own contract, and it makes a change of owner something the director can audit later.

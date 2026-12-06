@@ -11,6 +11,10 @@ sources:
     resource: "Andrew S. Grove (1983, 2015 ed.), ch. 1 (Adding Value; high-volume breakfast factory)"
   - title: "High Output Management"
     resource: "Andrew S. Grove (1983, 2015 ed.), ch. 2 (Assuring Quality)"
+  - title: "Management 3.0: Leading Agile Developers, Developing Agile Leaders"
+    resource: "Jurgen Appelo, ch. 18 (certification and supervision; prevention before inspection; zero-defect goal)"
+  - title: "Turn the Ship Around!"
+    resource: "L. David Marquet, ch. 10 (the perfect but irrelevant charts; review layers that check procedure, not effectiveness)"
 ---
 
 Grove calls it a basic characteristic of every production flow that material
@@ -85,3 +89,23 @@ supervision form of this rule (see
 [delegation with monitoring](delegation-with-monitoring.md)), and a
 [leading indicator](leading-indicators.md) watched during the run tells you
 when to raise the rate.
+
+## Check the purpose, not only the procedure
+
+Marquet's submarine built a navigation chart that every review layer passed, and
+that was useless: the route was correct by procedure and not the one the enemy
+would have taken. He calls the result "perfect, but irrelevant." The review chain
+checked correctness and missed effectiveness. For an agent, an inspection that
+only tests the form of the output, such as a schema, a format or a passing
+check, can pass a result that does not address the goal. The final inspection
+should therefore test the purpose the output serves, with a criterion the reviewer
+can apply, as well as the procedure that produced it.
+
+## Prevent first, and rank what to chase
+
+Prevention built into the agent's setup comes before inspection of its output,
+and inspection is the last of several layers, as
+[layered controls for agent competence](layered-controls-for-agent-competence.md)
+sets out. Appelo also rejects zero-defect inspection as a goal, since its cost
+rises steeply as the defect rate falls. So defects should be ranked by cost, and
+the lowest-ranked may be left to a later stage where detecting them is cheaper.

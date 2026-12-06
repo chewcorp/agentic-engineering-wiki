@@ -7,6 +7,8 @@ evidence: weak
 sources:
   - title: "Intelligent AI Delegation"
     resource: "Tomašev, Franklin, Osindero (Google DeepMind), arXiv:2602.11865, §4.1 Task Decomposition (contract-first decomposition)"
+  - title: "Intelligent AI Delegation"
+    resource: "Tomašev, Franklin, Osindero (Google DeepMind), arXiv:2602.11865, §6.1 Towards Delegation-centred Protocols (verification policy agreed before execution)"
 ---
 
 A director can only delegate a result that can be checked. Tomašev and colleagues
@@ -42,3 +44,17 @@ before a consequential step.
 
 The source is a conceptual framework in a preprint with no measured effect of
 the rule on error rates, so it is best read as a design discipline.
+
+## Agree the evidence before the work starts
+
+The framework's proposed extensions to agent protocols include a verification policy
+carried in the task itself. The delegator names the kinds of evidence it will accept
+for the result, such as a test log, a signed artifact or a trace, and whether a
+validator must sign them. The delegate has to confirm before accepting the task
+that it can produce that evidence, and a delegate that cannot should decline during
+matching rather than fail later. The authors present this as an illustrative design,
+not a tested one. For a director working without a protocol, the same discipline is
+a short line in the brief: the evidence the director will accept, and the agent's
+confirmation that it can produce it before work begins. A unit whose evidence the
+agent cannot produce is one the director has not yet made verifiable, and should be
+split again, as the contract-first rule above requires.

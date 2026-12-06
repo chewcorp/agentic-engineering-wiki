@@ -13,8 +13,14 @@ sources:
     resource: "Andrew S. Grove (1983, 2015 ed.), ch. 12 (delegating versus abdicating)"
   - title: "Observability in the AI-Native Era"
     resource: "Hilliary Lipsig, Andreas Grabner, Robert Rati, ch. 10 (Evolving trust; A trust framework was born)"
+  - title: "Turn the Ship Around!"
+    resource: "L. David Marquet, ch. 18 (Don't brief, certify: questions to the team and a real decision on readiness)"
   - title: "AI Agents"
     resource: "AI Agents (Koenigstein), ch. 7, Monitoring Your Agents (Table 7-2 and the monitoring-granularity sidebar)"
+  - title: "Turn the Ship Around!"
+    resource: "L. David Marquet, ch. 10 (short, early conversations: the check-in keeps the crew in control of the solution)"
+  - title: "Turn the Ship Around!"
+    resource: "L. David Marquet, ch. 5 (onboarding by walkabout rather than records review; the flashlight test)"
 ---
 
 Grove's rule is short: **"Delegation without follow-through is abdication."**
@@ -55,6 +61,12 @@ Grove applies production quality-assurance principles to monitoring:
   before more work is built on it. For agents: review the plan or the first
   slice before the full change. This is the production rule in
   [inspection at the lowest-value stage](inspection-at-the-lowest-value-stage.md).
+  Marquet's early check-in is a short question, "show me what you are working
+  on," asked before the work is far along, which lets the delegate keep the
+  solution while the director catches a misread intent. His caveat applies to
+  agents too: a director who helps shape the early plan becomes committed to it
+  and may review the later output less detachedly, so the check-in should ask
+  about the approach, not write it.
 - **Vary the sampling rate by delegate and task.** Monitor a newly delegated
   task more and a familiar one less, and base the rate on experience and past
   performance on **that specific task**, not on general ability. Reduce
@@ -71,6 +83,21 @@ Grove applies production quality-assurance principles to monitoring:
   incident or after a major architectural change. The return to full
   sampling is the monitoring side of tightening supervision when the
   environment changes.
+
+## Certify the start, do not brief it
+
+Marquet found that a briefing read from the manual, once and passively, taught the crew
+little, because no one was accountable for having studied it and the operation went ahead
+whatever the listeners understood. His replacement was a certification: the lead questions
+each team member on their role and the procedure, and the team is judged ready or not
+before the operation starts, with a real option to postpone. For an agent, the equivalent
+is a readiness check before a run in which the agent states its plan for its own role and
+answers questions on the procedure and the known failure paths, and the director decides
+go or no-go on the answers. A system prompt that the agent has read but never been asked
+about is the briefing; the check is what certifies it. The role assignment should reach the
+agent before the run, so that it can prepare, which is the same point as the
+[responsibility brief](responsibility-brief.md). This is the wiki's application to agents,
+not a claim Marquet makes about them.
 
 ## A worked trust ladder
 
@@ -108,3 +135,24 @@ mean approval. That tests the quality of the thinking without redoing it. For
 an agent asking for approval of a consequential action, the transfer is to ask
 for its reasoning and evidence and probe that, which is where a
 [human approval gate](../harness/human-approval-gates.md) earns its cost.
+
+## Look at the work, not only the report
+
+When Marquet took command of his submarine he set aside the two weeks of records
+review that the Navy prescribed and walked the ship instead, asking each officer or
+chief to show him their spaces. He asked each guide to bring a flashlight. It was
+not meant as a test, but most of the lights were dead or dim, and that one cheap
+item stood for the state of the whole ship. He bought a working light and carried
+it, and others began carrying theirs. This is the wiki's application to agents,
+not a claim the book makes about them.
+
+For an agent the lesson is to inspect the artifact itself: the workspace, the
+output, the state the run left behind, rather than the agent's own account of it or
+a summary of the records. The summary is what the agent chose to say, and a
+director who reads only summaries learns what the agent knows how to report. Pick a
+probe that is cheap to check and stands for many things, such as one sample file, a
+running service's health endpoint or a single record in the store, and look at it
+directly. If the probe is decayed, the rest of the work is suspect and the director
+should look wider. The [transitive monitoring](transitive-monitoring-by-attestation.md)
+note makes the same point for signed reports: a report tells the director what the
+reporter claims, and a direct look is what tests the claim.

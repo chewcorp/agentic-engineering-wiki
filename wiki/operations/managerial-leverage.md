@@ -8,6 +8,10 @@ description: >
 sources:
   - title: "High Output Management"
     resource: "Andrew S. Grove (1983, 2015 ed.), ch. 3 (What Is a Manager's Output?, Leverage of Managerial Activity, High-Leverage Activities)"
+  - title: "High Output Management"
+    resource: "Andrew S. Grove (1983, 2015 ed.), ch. 13 (Reviewing the Ace: improving the strongest performers as the highest-leverage review)"
+  - title: "Turn the Ship Around!"
+    resource: "L. David Marquet, ch. 1 (the Will Rogers attempt: reverting to personal control, becoming \"indispensable\")"
 ---
 
 Grove defines a manager's output as **the output of the organization under
@@ -63,3 +67,38 @@ Grove's practical answer to both is to delegate with monitoring (see
 [delegation with monitoring](delegation-with-monitoring.md)) and to raise
 the delegate's [task-relevant maturity](task-relevant-maturity.md) so the
 cheapest supervision style becomes safe.
+
+## Put improvement where the volume is
+
+Grove's observation about performance reviews carries over to review time. Supervisors
+tend to spend their effort either justifying a strong rating or writing step-by-step
+corrective plans for weak performers, while the strongest people, who do a large
+share of the work, are reviewed least for improvement. For a fleet the equivalent is
+the agent stream that produces the most output. A small gain there moves the fleet's
+total more than a large repair of a low-volume stream, so some review time should go
+to improving the busiest agents that are already doing well, not only to fixing the
+ones that are failing.
+
+## A director who checks everything is the bottleneck
+
+Marquet's first attempt to share decisions on his submarine failed, and he
+went back to personal control: he briefed every event, approved every decision,
+took messages at all hours, and caught most errors himself. He describes himself
+as "indispensable" and worried about what would happen when he was "tired,
+asleep, or wrong". This is the Will Rogers account, and the lesson he draws is
+that a unit whose quality depends on one person's attention is capped by that
+person's time, and its errors reach the work unchecked whenever that person is
+absent or wrong. This is the wiki's application to agents, not a claim the book
+makes about them.
+
+Grove's leverage argument points the same way. A director's own checks are one
+activity among many, and the ones that matter most are those that change what
+the agents do next time. For a fleet, a director who reads every output before
+it moves on is the single point of failure in the design. The way out is to move
+the checks into the environment the agents work in, through standing
+instructions, deterministic checks and inspection stages (see
+[inspection at the lowest-value stage](inspection-at-the-lowest-value-stage.md)),
+so the director sees the exceptions and a sample rather than the whole stream,
+which is the move [governance by exception](governance-by-exception.md) describes.
+Marquet's wider claim is that competence cannot rest with one leader; for a fleet
+it cannot rest with the director's attention either.
