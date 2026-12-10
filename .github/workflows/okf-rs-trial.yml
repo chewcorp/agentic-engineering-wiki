@@ -1,0 +1,52 @@
+# Drop-in trial (CCP-1239): run the wiki's okf steps with okf-rs next to
+# okf-core and fail on any difference. okf-core in site.yml stays the gate.
+# Rollback: delete this file.
+name: okf-rs trial
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    env:
+      B: --bundle agentic-engineering
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install okf-core and okf-rs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          pip install okf-core \
+            --index-url https://chewcorp.github.io/okf-core/simple/ \
+            --extra-index-url https://pypi.org/simple/
+          export OKF_INSTALL_DIR="$RUNNER_TEMP/okf-rs"
+          curl -fsSL https://raw.githubusercontent.com/chewcorp/okf-rs/main/install.sh | sh
+          echo "RS=$OKF_INSTALL_DIR/okf" >> "$GITHUB_ENV"
+      - name: validate
+        run: |
+          set +e
+          okf validate $B > core.txt 2>&1; echo "exit $?" >> core.txt
+          "$RS" validate $B > rs.txt 2>&1; echo "exit $?" >> rs.txt
+          diff -u core.txt rs.txt
+      - name: graph --broken
+        run: |
+          okf graph $B --broken 2>/dev/null > core.json || true
+          "$RS" graph $B --broken 2>/dev/null > rs.json || true
+          python -c "import json,sys; a,b=(json.load(open(f)) for f in sys.argv[1:]); sys.exit(0 if a==b else 'graph --broken differs')" core.json rs.json
+      - name: index --recurse
+        run: |
+          "$RS" index $B --recurse > /dev/null
+          git status --porcelain -- wiki | tee rs-index.txt
+          git checkout -- wiki
+          okf index $B --recurse > /dev/null
+          git status --porcelain -- wiki > core-index.txt
+          diff -u core-index.txt rs-index.txt
