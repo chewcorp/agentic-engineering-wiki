@@ -22,13 +22,11 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install okf-core and okf-rs
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
           # okf-rs v0.1.0 ports okf-core 0.7.0, which is not on the index yet (0.6.0 is).
           pip install "okf-core @ git+https://github.com/chewcorp/okf-core@69b44a59a22c87c67e918453551865c6baededa6"
           export OKF_INSTALL_DIR="$RUNNER_TEMP/okf-rs"
-          curl -fsSL https://raw.githubusercontent.com/chewcorp/okf-rs/main/install.sh | sh
+          curl -fsSL https://raw.githubusercontent.com/chewcorp/okf-rs/v0.1.0/install.sh | sh -s v0.1.0
           echo "RS=$OKF_INSTALL_DIR/okf" >> "$GITHUB_ENV"
       - name: validate
         run: |
@@ -38,14 +36,17 @@ jobs:
           diff -u core.txt rs.txt
       - name: graph --broken
         run: |
-          okf graph $B --broken 2>/dev/null > core.json || true
-          "$RS" graph $B --broken 2>/dev/null > rs.json || true
+          set +e
+          okf graph $B --broken 2>/dev/null > core.json; echo $? > core.rc
+          "$RS" graph $B --broken 2>/dev/null > rs.json; echo $? > rs.rc
+          diff core.rc rs.rc || exit 1
           python -c "import json,sys; a,b=(json.load(open(f)) for f in sys.argv[1:]); sys.exit(0 if a==b else 'graph --broken differs')" core.json rs.json
       - name: index --recurse
         run: |
+          # Compare full contents, including new files, from the same clean tree.
           "$RS" index $B --recurse > /dev/null
-          git status --porcelain -- wiki | tee rs-index.txt
-          git checkout -- wiki
+          git add -A wiki && git diff --cached -- wiki > rs-index.diff
+          git reset -q --hard && git clean -fdq -- wiki
           okf index $B --recurse > /dev/null
-          git status --porcelain -- wiki > core-index.txt
-          diff -u core-index.txt rs-index.txt
+          git add -A wiki && git diff --cached -- wiki > core-index.diff
+          diff -u core-index.diff rs-index.diff
