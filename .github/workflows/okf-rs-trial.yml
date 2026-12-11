@@ -1,0 +1,54 @@
+# Drop-in trial (CCP-1239): run the wiki's okf steps with okf-rs next to
+# okf-core and fail on any difference. okf-core in site.yml stays the gate.
+# Rollback: delete this file.
+name: okf-rs trial
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    env:
+      B: --bundle agentic-engineering
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install okf-core and okf-rs
+        run: |
+          # okf-rs v0.1.0 ports okf-core 0.7.0, which is not on the index yet (0.6.0 is).
+          pip install "okf-core @ git+https://github.com/chewcorp/okf-core@69b44a59a22c87c67e918453551865c6baededa6"
+          export OKF_INSTALL_DIR="$RUNNER_TEMP/okf-rs"
+          curl -fsSL https://raw.githubusercontent.com/chewcorp/okf-rs/v0.1.0/install.sh | sh -s v0.1.0
+          echo "RS=$OKF_INSTALL_DIR/okf" >> "$GITHUB_ENV"
+      - name: validate
+        run: |
+          set +e
+          okf validate $B > core.txt 2>&1; echo "exit $?" >> core.txt
+          "$RS" validate $B > rs.txt 2>&1; echo "exit $?" >> rs.txt
+          diff -u core.txt rs.txt
+      - name: graph --broken
+        run: |
+          set +e
+          okf graph $B --broken 2>/dev/null > core.json; echo $? > core.rc
+          "$RS" graph $B --broken 2>/dev/null > rs.json; echo $? > rs.rc
+          diff core.rc rs.rc || exit 1
+          python -c "import json,sys; a,b=(json.load(open(f)) for f in sys.argv[1:]); sys.exit(0 if a==b else 'graph --broken differs')" core.json rs.json
+      - name: index --recurse
+        run: |
+          # Compare full contents, including new files, from the same clean tree.
+          "$RS" index $B --recurse > /dev/null
+          git add -A wiki && git diff --cached -- wiki > rs-index.diff
+          git reset -q --hard && git clean -fdq -- wiki
+          okf index $B --recurse > /dev/null
+          git add -A wiki && git diff --cached -- wiki > core-index.diff
+          diff -u core-index.diff rs-index.diff
