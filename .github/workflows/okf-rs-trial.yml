@@ -25,9 +25,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          pip install okf-core \
-            --index-url https://chewcorp.github.io/okf-core/simple/ \
-            --extra-index-url https://pypi.org/simple/
+          # okf-rs v0.1.0 ports okf-core 0.7.0, which is not on the index yet (0.6.0 is).
+          pip install "okf-core @ git+https://github.com/chewcorp/okf-core@69b44a59a22c87c67e918453551865c6baededa6"
           export OKF_INSTALL_DIR="$RUNNER_TEMP/okf-rs"
           curl -fsSL https://raw.githubusercontent.com/chewcorp/okf-rs/main/install.sh | sh
           echo "RS=$OKF_INSTALL_DIR/okf" >> "$GITHUB_ENV"
