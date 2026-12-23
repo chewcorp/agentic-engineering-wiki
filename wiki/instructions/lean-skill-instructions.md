@@ -14,7 +14,7 @@ sources:
   - title: "Claude Code docs, Extend Claude with skills"
     resource: "https://code.claude.com/docs/en/skills (read 2 Oct 2026)"
   - title: "Safety clutter: the accumulation and persistence of 'safety' work that does not contribute to operational safety"
-    resource: "Rae, Provan, Weber, Dekker, § Characterizing safety clutter: Clutter by over-specification (read through a note of 23 Dec 2026)"
+    resource: "Rae, Provan, Weber, Dekker (2018), § Characterizing safety clutter: Clutter by over-specification"
 ---
 
 A skill should be short enough that every line earns its place, with the essential instructions in the first 100 lines. A recent Claude change reportedly loads skills with the equivalent of `head -100`, so anything below line 100 may never reach the agent; that report is unconfirmed. The public Claude Code docs do not yet describe that limit. They recommend keeping `SKILL.md` under 500 lines with detail moved to supporting files, and say that after auto-compaction only the first 5,000 tokens of each invoked skill are re-attached. Both point the same way: what matters must come first, and the tail of a file is the least reliable place for anything load-bearing.

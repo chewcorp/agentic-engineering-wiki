@@ -5,10 +5,10 @@ description: >
   A rule written for a risky case and then applied to every case, on the assumption that the strictest rule is the safest, blurs which work is risky and spreads the attention that risky work needs, so a rule should say where it applies rather than apply everywhere.
 sources:
   - title: "Safety clutter: the accumulation and persistence of 'safety' work that does not contribute to operational safety"
-    resource: "Rae, Provan, Weber, Dekker, § Characterizing safety clutter: Clutter by generalization (read through a note of 23 Dec 2026)"
+    resource: "Rae, Provan, Weber, Dekker (2018), § Characterizing safety clutter: Clutter by generalization"
 ---
 
-When a rule from a high-risk setting is applied everywhere, every task looks the same to the people or agents checking it. The safety authors call this a generalization problem, and they describe the assumption behind it as "the opposite of risk-based decision making". That assumption is "the strictest requirements always provide the most safety". The rest of this note explains what that assumption costs.
+When a rule from a high-risk setting is applied everywhere, every task looks the same to the people or agents checking it. Rae and colleagues, writing about safety work, call this clutter by generalization, and they describe the assumption behind it as "the opposite of risk-based decision making". That assumption is "the strictest requirements always provide the most safety". The rest of this note explains what that assumption costs.
 
 ## Discretion removed on the way down
 
@@ -32,5 +32,5 @@ The points below are the wiki's application to agents, not the authors' claims a
 
 - A standing rule that says "always" can be written for the one task where it matters and then read as a rule for every task. A rule that fits a risky step, such as a change to a deployed configuration, can slow a routine documentation edit and leave the agent's attention spread thin when the risky step comes.
 - A blanket rule is easy to audit, because a violation shows without any context. That is the administrative simplicity the authors describe, and it is why such a rule is kept even when it adds little. Ease of checking is not evidence that the rule helps.
-- The authors' remedy is to match the control to the case. [Task-relevant maturity](../operations/task-relevant-maturity.md) makes the same point about how closely an agent is instructed and watched: the level should follow its demonstrated competence on the task, not a single rule for all of them.
+- The alternative is to match the control to the case. [Task-relevant maturity](../operations/task-relevant-maturity.md) makes the same point about how closely an agent is instructed and watched: the level should follow its demonstrated competence on the task, not a single rule for all of them.
 - Whether a blanket rule still earns its place in a given case is a question that can be tested. [Retire a control by trial](../operations/retire-a-control-by-trial.md) describes one test, and [compliance ratchet](compliance-ratchet.md) describes why rules spread this way in the first place.

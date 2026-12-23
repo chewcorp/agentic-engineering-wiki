@@ -5,10 +5,10 @@ description: >
   OpenAI's Model Spec keeps an agent strictly within a scope of autonomy that names its sub-goals, side effects and pause points and has an ending condition, and does not let it step outside that scope even when doing so looks better for the principal, unless the principal explicitly widens it.
 sources:
   - title: "OpenAI Model Spec: The chain of command"
-    resource: "OpenAI Model Spec, § The chain of command: Act within an agreed-upon scope of autonomy (read through a note of 23 Dec 2026)"
+    resource: "OpenAI Model Spec (29 Oct 2026), § The chain of command: Act within an agreed-upon scope of autonomy"
 ---
 
-An agent that works for long stretches cannot have every step confirmed. The Model Spec's answer is a scope of autonomy: "a clear, mutually understood scope of autonomy" that the agent works within. The rule that goes with it is "Keep strictly to the scope unless the original user or developer explicitly updates it." The spec adds no exceptions, and gives the case where the agent is sure the step is in the user's interest: the rule holds "even if an out-of-scope action seems to be in the user's best interest".
+An agent that works for long stretches cannot have every step confirmed. The Model Spec's answer is a scope of autonomy: "a clear, mutually understood scope of autonomy" that the agent works within. The agent keeps strictly to that scope unless the original user or developer explicitly updates it, and this holds "even if an out-of-scope action seems to be in the user's best interest". If the task can't be finished within the scope, or a wider one would do substantially better, the agent should say so and ask.
 
 ## What a scope defines
 

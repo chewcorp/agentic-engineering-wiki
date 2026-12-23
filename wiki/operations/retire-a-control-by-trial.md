@@ -5,7 +5,7 @@ description: >
   Test whether a standing control still helps by trialling its removal on a small case with a stated measure, holding removal to the same evidence bar as addition, and restoring the control if the outcome gets worse.
 sources:
   - title: "Safety clutter: the accumulation and persistence of 'safety' work that does not contribute to operational safety"
-    resource: "Rae, Provan, Weber, Dekker, § Dealing with safety clutter: Specific recommendations; § Conclusion and further work (read through a note of 23 Dec 2026)"
+    resource: "Rae, Provan, Weber, Dekker (2018), § Dealing with safety clutter: Specific recommendations; § Conclusion and further work"
   - title: "Management 3.0: Leading Agile Developers, Developing Agile Leaders"
     resource: "Jurgen Appelo, ch. 17 (Risk Perception and False Security; Rules versus Constraints), as reported in a note of 6 Dec 2026"
 ---
@@ -28,8 +28,6 @@ Investigating the trial also counts as doing something, and it produces a delive
 
 The study's point is that a few trials change where the burden of proof sits. Anyone proposing a new activity must show that it is not another activity with no effect. The bar for adding rises and the bar for removing falls. The wiki's reading is that the evidence should be the same in both directions. For an agent, this means a new line or check goes through the same question as a removal: what specific effect is it meant to have, and how would the team see it? The test should not be applied to removal alone.
 
-The wiki recommends that each trial record its owner and its review date. This applies whether the control is being added, kept, relaxed or removed. A review date set only for removals would make removal the only change that has to be revisited.
-
 ## Caveats
 
 The study says the harms of clutter are well evidenced, but that this does not prove deliberate reduction brings matching benefits. Its words are "In a complex system, there is no such thing as a 'simple' intervention with predictable consequences." A trial can show that a control makes no difference, or it can show that removing it changes things in a way nobody expected.
@@ -41,6 +39,8 @@ Appelo reports an example of the second kind. Hans Monderman's experiments in th
 The points below are the wiki's application to agents, not the study's claims.
 
 - Before a control is trialled off, name the outcome it protects, the measure that would show a change, and the case the trial runs on. A control that protects a rare, costly failure needs a different trial from one that protects a routine step.
+- "Nobody has shown that it helps" is a reason to run the trial, not a result. The benefit may be missing, or nobody may have measured it.
+- The result can be to keep the control, narrow it to the cases where it made a difference, or remove it.
 - Keep the trial small and reversible. The rollback is part of the design, not an afterthought.
 - Some controls can be removed without a trial. A line that changes nothing needs only the no-op test in [sediment](../instructions/sediment.md).
 - The study's warning that something going wrong "is not evidence that something needs to be done" applies here too. An incident is a reason to look at a control, not a reason to remove or keep one.

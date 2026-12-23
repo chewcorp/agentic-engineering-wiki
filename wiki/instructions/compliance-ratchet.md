@@ -5,10 +5,10 @@ description: >
   Standing rules pile up because the evidence asked for adding a rule is lower than the evidence asked for removing one, and the events that trigger additions far outnumber the occasions for removal, so adding and removing a rule should face the same test.
 sources:
   - title: "Safety clutter: the accumulation and persistence of 'safety' work that does not contribute to operational safety"
-    resource: "Rae, Provan, Weber, Dekker, § Explaining safety clutter; § Clutter removal requires an 'evidence-based' approach; § What clutter costs (read through notes of 23 Dec 2026)"
+    resource: "Rae, Provan, Weber, Dekker (2018), § Explaining safety clutter; § Clutter removal requires an 'evidence-based' approach; § What clutter costs"
 ---
 
-Rules that are added and never removed get stricter over time. The safety-clutter study calls this the ratchet effect. One of its drivers is an asymmetry in evidence. In the study's organisations, the authors write, "evidence is not demanded for adding activities, but is demanded for removing activities." Adding a rule needs no proof that it works, while removing one needs proof.
+When rules are easy to add and hard to remove, they pile up. The safety-clutter study calls this the ratchet effect. One of its drivers is an asymmetry in evidence. In the study's organisations, the authors write, "evidence is not demanded for adding activities, but is demanded for removing activities." Adding a rule needs no proof that it works, while removing one needs proof.
 
 ## Two asymmetries
 
@@ -16,7 +16,7 @@ The authors identify two asymmetries that drive the ratchet. The first is that "
 
 The evidence standard is one part of the first asymmetry. Three effects follow from a weak evidence culture. Proposers of a new practice are not asked to show that it works. Tests are rarely funded, so there is no persuasive case for removal later. And the bar for removing a practice ends up higher than the bar for adding one.
 
-Two further effects keep the ratchet in place. Questioning one activity can look like questioning safety itself, and the authors quote "Strong safety climates can discourage even well-motivated skepticism." A few sincere supporters can keep a practice going even when most people think it is ineffective. Confirmation bias also plays a part, since a handful of apparent successes can justify a rule that works somewhere and is applied everywhere.
+Two further effects keep the ratchet in place. Questioning one activity can look like questioning safety itself, and the authors write that "Strong safety climates can discourage even well-motivated skepticism." A few sincere supporters can keep a practice going even when most people think it is ineffective. Confirmation bias also plays a part, since a handful of apparent successes can justify a rule that works somewhere and is applied everywhere.
 
 ## Why incidents add rules
 
@@ -27,14 +27,14 @@ The authors offer four causes of the ratchet, and they present them tentatively,
 3. **A separate safety role.** Practitioners are trained and rewarded for adding programmes, and they are almost never asked to remove one. Practices also travel between firms and arrive without regard to local context.
 4. **Goal-based regulation.** When no one knows how much is enough, and the test comes after an accident with the burden of proof reversed, activity becomes defensible, "which is not the same thing as rational".
 
-## What the ratchet costs
+## What the clutter costs
 
-The study lists four costs of the ratchet.
+The study describes four costs of the clutter that builds up.
 
 - **Ownership.** When unproductive work is labelled as safety, people pay lip service to it, and the label signals that it may be ignored "with a wink and a nod".
 - **Adaptability.** Each rule constrains the safe ways of working as much as the unsafe ones. The study's extreme case is a set of rules that leaves "no possible way to complete the task without breaking one of them". Workers then break a rule or invent a workaround.
-- **Trust.** Checks that signal distrust can encourage the untrustworthiness they address. The study also reports that one estimate put unnecessary safety activities at 3% of total project cost.
-- **Corners.** Clutter makes cutting corners the obvious way to recover a slipping schedule. Skipping steps earns praise, and that is dangerous when nobody says which steps are the necessary ones.
+- **Trust.** Checks that signal distrust can encourage the untrustworthiness they address.
+- **Corners.** Clutter makes cutting corners the obvious way to recover a slipping schedule. Skipping steps earns praise, and that is dangerous when nobody says which steps are the necessary ones. One study put unnecessary safety activities at 3% of total project cost.
 
 ## What this means for an agent
 

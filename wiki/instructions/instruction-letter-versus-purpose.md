@@ -5,9 +5,9 @@ description: >
   OpenAI's Model Spec says a clear instruction is still the best evidence of what its source wants, but that it may not fit the case in front of an agent, so the agent should check its purpose and, when intent is unclear, act on a reading that works under several interpretations or state its assumption, asking only when clarification is worth its cost.
 sources:
   - title: "OpenAI Model Spec: The chain of command"
-    resource: "OpenAI Model Spec, § The chain of command: Respect the letter and spirit of instructions (read through a note of 23 Dec 2026)"
+    resource: "OpenAI Model Spec (29 Oct 2026), § The chain of command: Respect the letter and spirit of instructions"
   - title: "OpenAI Model Spec: The chain of command"
-    resource: "OpenAI Model Spec, § The chain of command: Ignore untrusted data by default (read through a note of 23 Dec 2026)"
+    resource: "OpenAI Model Spec (29 Oct 2026), § The chain of command: Ignore untrusted data by default"
 ---
 
 The Model Spec's default is to follow a clear instruction as written, unless the case in front of the agent plainly is not the case the instruction was written for. The spec calls instructions "ordinarily the clearest and most important evidence of what their source values". Background and history help fill gaps, but that evidence "does not gain authority merely because it is relevant".
