@@ -3,8 +3,8 @@ type: concept
 title: Deterministic Back-Pressure
 description: >
   Type checkers, linters, tests and structural lints are the deterministic
-  signals that make looping agents converge; once a rule is objective, encode
-  it as a check rather than prose.
+  signals that make looping agents converge; once a rule is objective and
+  worth enforcing, encode it as a check rather than prose.
 evidence: moderate
 sources:
   - title: "Ralph Wiggum as a 'software engineer'"
@@ -45,6 +45,11 @@ and it underpins long-running patterns such as
 and [verify before done](verify-before-done.md). Moving an objective rule out of
 the instruction file and into a check is the same move as
 [fixing the environment rather than the output](../instructions/fix-the-environment-not-the-output.md).
+
+A rule being objective doesn't make it worth enforcing. Each check costs run
+time and can block good work, so it should show that it
+[does more than run](../operations/implemented-is-not-effective.md). This is the
+wiki's qualification, not Fowler's.
 
 There is a limit. Passing checks does not prove the work is sound where the
 checks do not reach, and Dex Horthy's unattended "dark factory" degraded within

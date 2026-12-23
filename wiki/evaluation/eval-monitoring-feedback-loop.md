@@ -3,8 +3,9 @@ type: concept
 title: Eval/Monitoring Feedback Loop
 description: >
   Couple an agent's offline eval suite and its production telemetry in both
-  directions: eval scores should predict what production shows, and every
-  production failure should come back as an eval case.
+  directions: eval scores should predict what production shows, and
+  production failures that matter to the agent's purpose should come back as
+  eval cases.
 sources:
   - title: "AI Engineering: Building Applications With Foundation Models"
     resource: "AI Engineering: Building Applications With Foundation Models (Chip Huyen), ch. 10"
@@ -32,8 +33,12 @@ as separate pre-deploy and post-deploy stages:
 - **Production failures become eval cases.** Promote real traces into eval
   fixtures. A failure found in telemetry, or a rejected agent proposal,
   becomes tomorrow's [regression case](capability-vs-regression-evals.md), so
-  the same class of failure is caught before the next deploy. Prune fixtures
-  that no longer reflect real usage. This is the continuous form of
+  the same class of failure is caught before the next deploy. Promote the
+  failures that matter to the agent's purpose, not every one: a finding that
+  was correctly declined doesn't earn a test because someone can write one
+  that fails (the wiki's own limit, for the reason given in
+  [decide whether a lasting fix is warranted](../operations/decide-whether-a-lasting-fix-is-warranted.md)).
+  Prune fixtures that no longer reflect real usage. This is the continuous form of
   [mining real usage for eval samples](eval-sample-sourcing.md).
   Google's SRE book wires two such triggers into operating agents. When a
   person reopens a ticket an agent resolved, the ticket enters evaluation,
