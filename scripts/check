@@ -7,9 +7,10 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
 
 # --target works with only Python installed, including distro Pythons marked
-# externally managed. A virtualenv is not required.
-TARGET="$ROOT/.venv"
-# One --target install: a second --target into the same directory replaces bin/.
+# externally managed. A virtualenv is not required. A fresh temp dir avoids
+# colliding with a contributor's .venv.
+TARGET="$(mktemp -d)"
+trap 'rm -rf -- "$TARGET"' EXIT
 python3 -m pip install --target "$TARGET" \
   'okf-core==0.6.0' \
   -r requirements-docs.txt \
@@ -34,9 +35,7 @@ sys.exit(1 if broken else 0)
 '
 
 index_fingerprint() {
-  find wiki -name index.md -print | LC_ALL=C sort | while IFS= read -r path; do
-    sha256sum "$path"
-  done
+  find wiki -name index.md -exec cksum {} + | LC_ALL=C sort
 }
 
 before="$(index_fingerprint)"
