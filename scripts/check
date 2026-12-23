@@ -6,15 +6,18 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
 
-python3 -m pip install \
+# --target works with only Python installed, including distro Pythons marked
+# externally managed. A virtualenv is not required.
+TARGET="$ROOT/.venv"
+python3 -m pip install --target "$TARGET" \
   'okf-core==0.6.0' \
   --index-url https://chewcorp.github.io/okf-core/simple/ \
   --extra-index-url https://pypi.org/simple/
-python3 -m pip install -r requirements-docs.txt
+python3 -m pip install --target "$TARGET" -r requirements-docs.txt
 
-# User installs land in ~/.local/bin, which is often missing from PATH.
-PATH="$(python3 -c 'import site, sysconfig; print(sysconfig.get_path("scripts") + ":" + site.getuserbase() + "/bin")'):$PATH"
-export PATH
+PATH="$TARGET/bin:$PATH"
+PYTHONPATH="$TARGET${PYTHONPATH:+:$PYTHONPATH}"
+export PATH PYTHONPATH
 
 okf validate --bundle agentic-engineering
 
@@ -29,10 +32,17 @@ for link in broken:
 sys.exit(1 if broken else 0)
 '
 
+index_fingerprint() {
+  find wiki -name index.md -print | LC_ALL=C sort | while IFS= read -r path; do
+    sha256sum "$path"
+  done
+}
+
+before="$(index_fingerprint)"
 okf index --bundle agentic-engineering --recurse
-if [ -n "$(git status --porcelain -- wiki)" ]; then
+after="$(index_fingerprint)"
+if [ "$before" != "$after" ]; then
   echo "Generated indexes are stale; run: okf index --bundle agentic-engineering --recurse"
-  git status --porcelain -- wiki
   exit 1
 fi
 
