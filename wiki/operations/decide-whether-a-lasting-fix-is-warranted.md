@@ -2,7 +2,7 @@
 type: concept
 title: Decide Whether a Lasting Fix Is Warranted
 description: >
-  After an agent failure or a review finding, correct the work if it needs it, then decide separately whether a lasting change is warranted, from how likely and severe a repeat is and what the change costs; no further action is a valid result, and a failing test alone does not justify a change.
+  After an agent mistake, failure or review finding, correct the work if it needs it, then decide separately whether a lasting change is warranted, from how likely and severe a repeat is and what the change costs; no further action is a valid result, and a failing test alone does not justify a change.
 evidence: weak
 sources:
   - title: "RCA2: Improving Root Cause Analyses and Actions to Prevent Harm (Version 2)"
@@ -25,8 +25,7 @@ The sources are a patient-safety guide and books on accidents and management. Th
 
 ## The possible results
 
-- **No further action.** Accept the remaining risk and record why.
-- **Correct this piece of work only.**
+- **No lasting change.** Correct this piece of work if the task needs it, accept the remaining risk, and record why.
 - **Simplify or remove** a step, rule or control that caused the failure or doesn't help.
 - **Improve an instruction** that was missing, unclear or in conflict.
 - **Add or strengthen a control.** [Corrective action strength](corrective-action-strength.md) compares the options.
@@ -39,7 +38,7 @@ The sources are a patient-safety guide and books on accidents and management. Th
 4. **Does the assumption behind the existing control still hold?** Leveson's audits check both that a constraint is enforced and that its underlying assumptions are still true.
 5. **What would the change cost?** Dekker lists adding a procedure among the false quick fixes, because it addresses one pathway seen in hindsight and makes the system more opaque. He adds that new technology creates new work and new failure modes. For an agent, a new rule is read on every run and can conflict with other rules, and a new check can stall or fail.
 
-If the risk is low and the change costs more than it saves, stop there. If the change is nearly free, it may be worth making even at low risk. RCA2's example is a set of poisonous plants in a children's waiting room, which scored lowest, needed no review, and were removed anyway.
+If the risk is low and the change costs more than it saves, stop there. If the change is nearly free to make and to keep, it may be worth making even at low risk. RCA2's example is a set of poisonous plants in a children's waiting room, which scored lowest, needed no review, and were removed anyway.
 
 The same questions apply to adding, tightening, relaxing and removing a rule. [Retire a control by trial](retire-a-control-by-trial.md) covers controls already in place, and the [compliance ratchet](../instructions/compliance-ratchet.md) describes what happens when changes only go one way.
 

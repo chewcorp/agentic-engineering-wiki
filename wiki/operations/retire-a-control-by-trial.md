@@ -2,7 +2,7 @@
 type: concept
 title: Retire a Control by Trial
 description: >
-  Test whether a standing control still helps by trialling its removal on a small case with a stated measure, holding removal to the same evidence bar as addition, and restoring the control if the outcome gets worse.
+  Decide whether to keep, narrow or remove a standing control, such as an approval step with no proven benefit, by trialling its removal on a small, reversible case with a stated measure, holding removal and addition to the same evidence bar.
 sources:
   - title: "Safety clutter: the accumulation and persistence of 'safety' work that does not contribute to operational safety"
     resource: "Rae, Provan, Weber, Dekker (2018), § Dealing with safety clutter: Specific recommendations; § Conclusion and further work"
@@ -40,7 +40,8 @@ The points below are the wiki's application to agents, not the study's claims.
 
 - Before a control is trialled off, name the outcome it protects, the measure that would show a change, and the case the trial runs on. A control that protects a rare, costly failure needs a different trial from one that protects a routine step.
 - "Nobody has shown that it helps" is a reason to run the trial, not a result. The benefit may be missing, or nobody may have measured it.
-- The result can be to keep the control, narrow it to the cases where it made a difference, or remove it.
+- If the outcome gets worse, restore the control. If it got worse only for some cases, narrow the control to those. If a trial able to show a difference shows none, remove it.
+- Don't trial removal on live work where a miss can't be undone. Test the control on known bad inputs instead. [Inspection at the lowest-value stage](inspection-at-the-lowest-value-stage.md) covers when a gate can become sampling.
 - Keep the trial small and reversible. The rollback is part of the design, not an afterthought.
 - Some controls can be removed without a trial. A line that changes nothing needs only the no-op test in [sediment](../instructions/sediment.md).
 - The study's warning that something going wrong "is not evidence that something needs to be done" applies here too. An incident is a reason to look at a control, not a reason to remove or keep one.

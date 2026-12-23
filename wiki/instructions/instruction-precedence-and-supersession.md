@@ -2,7 +2,7 @@
 type: concept
 title: Instruction Precedence and Supersession
 description: >
-  When instructions conflict, OpenAI's Model Spec settles authority first, then lets a later instruction replace an earlier one at the same level, whether it tightens or relaxes it; other vendors differ, so a system should write down its own rule.
+  When instructions conflict, OpenAI's Model Spec settles authority first, then lets a later instruction replace an earlier one at the same level, whether it tightens or relaxes it. Anthropic's constitution instead prefers the more cautious of two operator instructions, so a system should write down its own rule.
 sources:
   - title: "OpenAI Model Spec: The chain of command"
     resource: "OpenAI Model Spec (29 Oct 2026), § The chain of command: Follow all applicable instructions, and the filter that supersedes candidate instructions"
