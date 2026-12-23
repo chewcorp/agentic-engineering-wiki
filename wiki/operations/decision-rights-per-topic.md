@@ -14,6 +14,8 @@ sources:
     resource: "L. David Marquet, ch. 8 (the worries about delegating a decision sorted into competence and clarity)"
   - title: "Management 3.0: Leading Agile Developers, Developing Agile Leaders"
     resource: "Jurgen Appelo, ch. 16 (Boundary list of authority: invisible electric fences; authority levels paired with key decision areas)"
+  - title: "Management 3.0: Leading Agile Developers, Developing Agile Leaders"
+    resource: "Jurgen Appelo, ch. 17 (Subsidiarity Principle; Rules versus Constraints), as reported in a note of 6 Dec 2026"
 ---
 
 Appelo gives each decision topic its own authority level on a seven-step
@@ -82,6 +84,12 @@ choice is the single-owner rule in the [responsibility brief](responsibility-bri
 Requiring agreement among agents costs time, and Appelo notes that sharing
 responsibility lowers the risk of one error while a single responsible holder is
 sometimes safer, so the choice depends on the decision.
+
+## Who writes the rule
+
+Appelo applies the subsidiarity principle to rules as well. Matters belong to the smallest, least centralised authority that can handle them effectively. A rule stays with the individual unless the individual cannot perform the work effectively that way, and then the rule moves up one level, with the same test repeated at each level. Appelo also says that a higher authority overriding a lower one must explain why its rule is more effective. His preference is for constraints rather than rules: the manager sets the boundary, and the people inside it write their own working rules, because fixed practices imposed as rules can take away the team's ability to adapt.
+
+For an agent, the wiki applies this as follows. Writing a rule is a decision on its own topic, and the same level scale can apply to it. The director sets the boundary and the purpose, and a rule is added to the agent's standing instructions only where the agent cannot yet do that work well under its own judgement. The test applies in the same way whether a rule is being added, tightened, relaxed or removed: the author has to say why the rule is more effective than the alternative. This is the wiki's application to agents, not a claim the book makes about them.
 
 ## Write the fences next to the levels
 
