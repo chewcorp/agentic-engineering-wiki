@@ -1,0 +1,39 @@
+#!/usr/bin/env bash
+# Run every step of the GitHub `check` job: install, validate, broken links,
+# generated indexes, and the strict site build.
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+cd "$ROOT"
+
+python3 -m pip install \
+  'okf-core==0.6.0' \
+  --index-url https://chewcorp.github.io/okf-core/simple/ \
+  --extra-index-url https://pypi.org/simple/
+python3 -m pip install -r requirements-docs.txt
+
+# User installs land in ~/.local/bin, which is often missing from PATH.
+PATH="$(python3 -c 'import site, sysconfig; print(sysconfig.get_path("scripts") + ":" + site.getuserbase() + "/bin")'):$PATH"
+export PATH
+
+okf validate --bundle agentic-engineering
+
+okf graph --bundle agentic-engineering --broken | python3 -c '
+import json, sys
+broken = json.load(sys.stdin)["broken_links"]
+print(f"{len(broken)} broken links")
+for link in broken:
+    source = link.get("source_concept_id") or link.get("source_path")
+    target = link.get("target") or link.get("target_concept_id")
+    print(f"{source} -> {target}")
+sys.exit(1 if broken else 0)
+'
+
+okf index --bundle agentic-engineering --recurse
+if [ -n "$(git status --porcelain -- wiki)" ]; then
+  echo "Generated indexes are stale; run: okf index --bundle agentic-engineering --recurse"
+  git status --porcelain -- wiki
+  exit 1
+fi
+
+mkdocs build --strict

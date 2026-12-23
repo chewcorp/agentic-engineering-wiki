@@ -16,26 +16,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install
-        run: |
-          pip install okf-core \
-            --index-url https://chewcorp.github.io/okf-core/simple/ \
-            --extra-index-url https://pypi.org/simple/
-          pip install -r requirements-docs.txt
-      - name: Validate bundle
-        run: |
-          okf validate --bundle agentic-engineering
-          okf graph --bundle agentic-engineering --broken | python -c "import json,sys; b=json.load(sys.stdin)['broken_links']; print(f'{len(b)} broken links'); sys.exit(1 if b else 0)"
-      - name: Check generated indexes are current
-        run: |
-          okf index --bundle agentic-engineering --recurse
-          if [ -n "$(git status --porcelain -- wiki)" ]; then
-            echo "Generated indexes are stale; run: okf index --bundle agentic-engineering --recurse"
-            git status --porcelain -- wiki
-            exit 1
-          fi
-      - name: Build site
-        run: mkdocs build --strict
+      - name: Check
+        run: ./scripts/check
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name == 'push'
         with:
