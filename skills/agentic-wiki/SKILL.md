@@ -5,8 +5,8 @@ description: Look up agentic engineering knowledge — prompting, context and me
 
 # Agentic engineering wiki
 
-The wiki is the `wiki/` folder at this plugin's root (two levels up from this
-file: `../../wiki/`). It holds atomic concept notes. Each note has a
+The wiki is the `wiki/` folder beside this file in the released plugin, or
+`../../wiki/` in a checkout of the repository. It holds atomic concept notes. Each note has a
 `title`, a one-sentence `description`, and `sources:` frontmatter, and
 connects to related notes with inline relative links.
 

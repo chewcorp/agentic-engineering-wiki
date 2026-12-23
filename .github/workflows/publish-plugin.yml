@@ -1,0 +1,36 @@
+# Publish the plugin zip as a GitHub Release when plugin.json's version has no
+# tag yet. rgh-market copies the newest release. The site workflow has already
+# validated the bundle on the pull request.
+name: Publish plugin
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish a new version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          name=$(jq -r .name plugin.json)
+          version=$(jq -r .version plugin.json)
+          tag="v$version"
+          if git ls-remote --exit-code --tags origin "refs/tags/$tag" >/dev/null; then
+            echo "$tag is already published."
+            exit 0
+          fi
+          mkdir -p dist/plugin
+          cp -r plugin.json LICENSE skills dist/plugin/
+          # A built copy; wiki/ stays the only source. Clients that load only skills get the notes too.
+          cp -r wiki dist/plugin/skills/agentic-wiki/
+          (cd dist/plugin && zip -qr "../$name-$version.zip" .)
+          gh release create "$tag" "dist/$name-$version.zip" \
+            --title "$name $version" --generate-notes --target "$GITHUB_SHA"
