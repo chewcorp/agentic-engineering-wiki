@@ -20,7 +20,7 @@ Two design axes define an agent:
 
 1. Its **environment** — the use-case world it operates in (a codebase, the web,
    a database, a kitchen, a road system).
-2. Its **set of actions**, augmented by its [tool inventory](harness/tool-inventory.md).
+2. Its **set of actions**, augmented by its [tool inventory](harness/does-not-exist-replay.md).
 
 Environment and tools are interdependent: the environment determines which
 tools are possible, while the tool inventory restricts which environments the
