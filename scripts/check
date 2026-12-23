@@ -9,11 +9,12 @@ cd "$ROOT"
 # --target works with only Python installed, including distro Pythons marked
 # externally managed. A virtualenv is not required.
 TARGET="$ROOT/.venv"
+# One --target install: a second --target into the same directory replaces bin/.
 python3 -m pip install --target "$TARGET" \
   'okf-core==0.6.0' \
+  -r requirements-docs.txt \
   --index-url https://chewcorp.github.io/okf-core/simple/ \
   --extra-index-url https://pypi.org/simple/
-python3 -m pip install --target "$TARGET" -r requirements-docs.txt
 
 PATH="$TARGET/bin:$PATH"
 PYTHONPATH="$TARGET${PYTHONPATH:+:$PYTHONPATH}"
