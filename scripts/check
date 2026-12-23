@@ -1,0 +1,49 @@
+#!/usr/bin/env bash
+# Run every step of the GitHub `check` job: install, validate, broken links,
+# generated indexes, and the strict site build.
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+cd "$ROOT"
+
+# --target works with only Python installed, including distro Pythons marked
+# externally managed. A virtualenv is not required. A fresh temp dir avoids
+# colliding with a contributor's .venv.
+TARGET="$(mktemp -d)"
+trap 'rm -rf -- "$TARGET"' EXIT
+python3 -m pip install --target "$TARGET" \
+  'okf-core==0.6.0' \
+  -r requirements-docs.txt \
+  --index-url https://chewcorp.github.io/okf-core/simple/ \
+  --extra-index-url https://pypi.org/simple/
+
+PATH="$TARGET/bin:$PATH"
+PYTHONPATH="$TARGET${PYTHONPATH:+:$PYTHONPATH}"
+export PATH PYTHONPATH
+
+okf validate --bundle agentic-engineering
+
+okf graph --bundle agentic-engineering --broken | python3 -c '
+import json, sys
+broken = json.load(sys.stdin)["broken_links"]
+print(f"{len(broken)} broken links")
+for link in broken:
+    source = link.get("source_concept_id") or link.get("source_path")
+    target = link.get("target") or link.get("target_concept_id")
+    print(f"{source} -> {target}")
+sys.exit(1 if broken else 0)
+'
+
+index_fingerprint() {
+  find wiki -name index.md -exec cksum {} + | LC_ALL=C sort
+}
+
+before="$(index_fingerprint)"
+okf index --bundle agentic-engineering --recurse
+after="$(index_fingerprint)"
+if [ "$before" != "$after" ]; then
+  echo "Generated indexes are stale; run: okf index --bundle agentic-engineering --recurse"
+  exit 1
+fi
+
+mkdocs build --strict

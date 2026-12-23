@@ -59,12 +59,11 @@ finding on it, and don't substitute figures from memory.
 
 The docs site is already running at `http://127.0.0.1:8000` (`mkdocs serve` from this repo). Use that process. A second `mkdocs serve` fails because port 8000 is taken.
 
-`okf` and `mkdocs` are on `PATH`. Dependencies live in the gitignored `.venv`. From this repo:
+The `check` job runs [`scripts/check`](scripts/check). That script installs
+pinned okf-core and the docs dependencies, then runs `okf validate`, the
+broken-link check, the index check and `mkdocs build --strict`. From this repo:
 
 ```bash
-okf validate --bundle agentic-engineering
-okf graph --bundle agentic-engineering --broken
-okf index --bundle agentic-engineering --recurse
-mkdocs build --strict
+./scripts/check
 okf search --bundle agentic-engineering "tool inventory size"
 ```
