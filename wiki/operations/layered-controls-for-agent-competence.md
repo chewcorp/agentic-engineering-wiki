@@ -2,7 +2,7 @@
 type: concept
 title: Layered Controls for Agent Competence
 description: >
-  Stack an agent's controls as successive fallbacks, from the agent's own standing habits through coaching, verified skill, tools, peer norms and an inspection layer, to the director's ruling, so that a failure which passes every layer is read as a gap in the stack to close by moving a control earlier or adding one.
+  Stack an agent's controls as successive fallbacks, from the agent's own standing habits through coaching, verified skill, tools, peer norms and an inspection layer, to the director's ruling, so that a failure which passes every layer is a prompt to ask whether to move, strengthen, simplify or remove a control, or to accept the risk.
 sources:
   - title: "Management 3.0: Leading Agile Developers, Developing Agile Leaders"
     resource: "Jurgen Appelo, ch. 18 (seven approaches to competence development, adapted from traffic management: self, coach, tests, tools, peers, supervisors, manager; each a fallback when the one before fails)"
@@ -52,7 +52,11 @@ agent on an unfamiliar task needs the tests and coaching layers first. Which
 layers are needed follows the same maturity and criticality judgments as the rest of
 the operations pillar.
 
-When a failure reaches the output after every layer has run, the stack has a
-gap. The fix is to move a control earlier, where it is cheaper, or to add one at
-the gap. Appelo's point that the cost lands on the customer if the stack fails
+When a failure reaches the output after every layer has run, the stack let it
+through. That isn't by itself a reason to add a layer. First
+[decide whether a lasting fix is warranted](decide-whether-a-lasting-fix-is-warranted.md);
+accepting the risk is one valid answer. If a fix is warranted, look at the controls
+already there: one can be moved earlier, where it is cheaper, or made stronger, or
+simplified, or removed if it got in the way. Add a new one when none of those would
+have stopped the failure. Appelo's point that the cost lands on the customer if the stack fails
 completely is the reason to keep the director's layer from being the only one.

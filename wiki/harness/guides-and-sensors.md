@@ -4,7 +4,8 @@ title: Guides and Sensors
 description: >
   Harness controls are feedforward guides (rules, docs) or feedback sensors
   (tests, analysis, reviewers), each computational or inferential; sensors
-  are placed by cost, cheap ones locally and fuller ones later.
+  are placed by cost, cheap ones locally and fuller ones later, and each
+  one needs evidence that it still earns its place.
 evidence: moderate
 sources:
   - title: "SE Radio 730: Birgitta Böckeler on Harness Engineering for AI Agents"
@@ -33,14 +34,18 @@ detectability while keeping humans accountable.
 
 Böckeler is candid about open problems: measuring how effective sensors are,
 conflicting constraints, guides going stale as models improve, and the sprawl
-of dozens of markdown files.
+of dozens of markdown files. Two neighbouring notes take these up: a control
+that is in place [may still not be effective](../operations/implemented-is-not-effective.md),
+and one that isn't can be [retired by trial](../operations/retire-a-control-by-trial.md).
 
 The frame explains several neighbouring practices. Deterministic sensors are
 what [back-pressure](back-pressure.md) means in practice, a short
 [steering file that points rather than explains](../instructions/steering-files-as-navigation-pointers.md)
 is a guide, and
 [fix the environment, not the output](../instructions/fix-the-environment-not-the-output.md)
-amounts to adding a guide or sensor after every failure. An LLM reviewer is an
+is one source of new guides and sensors, once a
+[lasting fix is warranted](../operations/decide-whether-a-lasting-fix-is-warranted.md).
+An LLM reviewer is an
 inferential sensor in the role of a
 [separate evaluator](../evaluation/separate-generator-from-evaluator.md).
 

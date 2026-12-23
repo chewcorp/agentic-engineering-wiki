@@ -2,7 +2,7 @@
 type: concept
 title: Actionable Corrective Feedback for Agents
 description: >
-  Correct an agent with feedback that says how the change helps the work and names a behaviour it can change, then carry that correction into the instructions it reads next time, rather than venting a complaint about the output.
+  Correct an agent with feedback that says how the change helps the work and names a behaviour it can change; add it to standing instructions only when the mistake recurs or would be costly to repeat.
 sources:
   - title: "No Rules Rules: Netflix and the Culture of Reinvention"
     resource: "Reed Hastings, Erin Meyer (2020), ch. 2 part 1 (the 4A feedback guidelines: aim to assist, actionable, appreciate, accept or discard)"
@@ -53,10 +53,14 @@ left out can go into a later update, once the first has been absorbed.
 
 An agent starts each run from what it is given. A correction given only in
 one thread reaches the next run only if the harness keeps that thread or
-memory. So an actionable correction usually ends as a change to the standing
-instructions, skills or examples the agent reads, which is how
-[training](training-is-the-directors-job.md) is done. A correction that recurs is the
-signal to turn it into a [skill](../instructions/skill-as-repeated-correction.md).
+memory. A one-off correction can stop there. When the mistake recurs, or repeating
+it would be costly, change the standing instructions, skills or examples the agent
+reads, which is how [training](training-is-the-directors-job.md) is done. A
+correction that recurs is the signal to turn it into a
+[skill](../instructions/skill-as-repeated-correction.md). Carrying every correction
+forward would feed the [compliance ratchet](../instructions/compliance-ratchet.md),
+so [decide whether a lasting fix is warranted](decide-whether-a-lasting-fix-is-warranted.md)
+first. This threshold is the wiki's own, not Hastings's or Grove's.
 
 ## Sign the feedback
 

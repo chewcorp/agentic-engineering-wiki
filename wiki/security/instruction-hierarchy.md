@@ -20,3 +20,6 @@ model-level defense that [system prompt architecture](../harness/system-prompt-a
 relies on; prompt- and system-level controls remain necessary because no model
 perfectly obeys the ranking. Calibrate safety finetuning for borderline requests
 too — refuse everything achieves zero violations and a useless product.
+
+Rank settles conflicts between levels. For two instructions at the same level, see
+[instruction precedence and supersession](../instructions/instruction-precedence-and-supersession.md).
