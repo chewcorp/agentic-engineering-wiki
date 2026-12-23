@@ -20,7 +20,7 @@ The question has to be safe to ask. The study suggests changing the framing from
 
 ## Make the trial say what it is for
 
-A trial forces a precise purpose. "We do this to make us safer" is too vague to test. The question becomes what specific local effect the control is meant to have, how that effect could be measured, and why it is good for safety overall. Many activities lose their plausibility at this point, and the authors count that as a result.
+A trial forces a precise purpose. "We do this to make us safer" is too vague to test. The question becomes what specific local effect the control is meant to have, how that effect could be measured, and why it is good for safety overall. Many activities lose their plausibility at this step.
 
 Investigating the trial also counts as doing something, and it produces a deliverable. The authors say that this satisfies the need to feel responsible. The results also answer later "what if?" challenges about why one activity is kept and another dropped.
 
@@ -32,7 +32,7 @@ The study's point is that a few trials change where the burden of proof sits. An
 
 The study says the harms of clutter are well evidenced, but that this does not prove deliberate reduction brings matching benefits. Its words are "In a complex system, there is no such thing as a 'simple' intervention with predictable consequences." A trial can show that a control makes no difference, or it can show that removing it changes things in a way nobody expected.
 
-Appelo reports an example of the second kind. Hans Monderman's experiments in the Netherlands removed traffic lights and signs at intersections. Appelo reports that throughput rose and casualties fell, and he explains this as people taking more responsibility when the false security of a sign is gone. Appelo's conclusion is that existing rules should be treated as rules of thumb, and that some should be abolished to prevent blind adherence. A traffic junction is a different setting from an agent's instructions, so this is one case, not evidence for agents. The wiki's inference is that a trial should watch the behaviour of the people and agents who remain, as well as the outcome the control was meant to protect.
+Appelo reports a case where removal helped. Hans Monderman's experiments in the Netherlands removed traffic lights and signs at intersections. Appelo reports that throughput rose and casualties fell, and he explains this as people taking more responsibility when the false security of a sign is gone. Appelo's conclusion is that existing rules should be treated as rules of thumb, and that some should be abolished to prevent blind adherence. A traffic junction is a different setting from an agent's instructions, so this is one case, not evidence for agents. The wiki's inference is that a trial should watch the behaviour of the people and agents who remain, as well as the outcome the control was meant to protect.
 
 ## What this means for an agent
 
