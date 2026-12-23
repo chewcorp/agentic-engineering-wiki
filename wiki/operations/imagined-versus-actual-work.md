@@ -2,9 +2,11 @@
 type: concept
 title: Imagined Versus Actual Work
 description: >
-  Written rules and procedures are much less effective than they are normally believed to be, so a director has to observe how the work is actually done before judging a rule, because a procedure written for an imagined scenario is either too rigid to fit the work or too general to act on.
+  Written rules describe work as someone imagined it, which can differ from how it is done, so observe the actual work before judging a rule, blaming a departure from it, or writing a new one.
 evidence: weak
 sources:
+  - title: "The Field Guide to Understanding 'Human Error', 3rd Edition"
+    resource: "Sidney Dekker, ch. 3 (Doing a Human Error Investigation): trace the gap between work-as-imagined and work-as-done; explanatory factors versus change levers"
   - title: "Resilience Engineering: Concepts and Precepts"
     resource: "Hollnagel, Woods, Leveson (eds.), ch. 19, commentary by Yushi Fujita on rules and procedures (read through a note of 13 Aug 2026)"
 ---
@@ -26,6 +28,12 @@ Fujita's view is that trying to fix a system at an optimal point for an extended
 The commentary's conclusion makes observation the first step. Knowing how people actually behave, and the background behind their choices, requires watching the work. The wiki's reading of the commentary is that a rule can then be judged against what happens, not against what was intended when it was written.
 
 The wiki's related notes describe the ways to watch the work without making every check a verdict. [Visibility without top-down tracking](visibility-without-top-down-tracking.md) describes state reports that pass no verdict. [Outcome versus process monitoring](outcome-versus-process-monitoring.md) describes tracking intermediate state during the work. [Narrated intent for supervision](narrated-intent-for-supervision.md) describes an agent that says what it is doing and why.
+
+## Finding the gap in an investigation
+
+Dekker's chapter on doing an investigation makes the gap between work-as-imagined and work-as-done a step in the investigation itself. The investigation should trace that gap, and extend its analysis from the action at the sharp end to the training, design, management, regulatory and industry conditions around it. The same chapter warns against matching fragments of what happened to a procedure selected with hindsight, against picking the evidence that supports a conclusion, and against collecting a list of cues the actors supposedly missed.
+
+The chapter also separates two kinds of factor. An explanatory factor is one that helps explain the failure, and a change lever is one that a team can move. They are not the same. The chapter's example is of hand injuries that were explained by poor visibility and time pressure, and that fell when preventive maintenance reduced the breakdowns that made workers stop on the road. The recommendation that worked was the lever, not the explanation. The wiki's inference is that a factor which explains an agent's failure needs a separate check that it can be changed before it is used to justify a fix. This is the question the [decide note](decide-whether-a-lasting-fix-is-warranted.md) asks about what a fix changes.
 
 ## What this means for an agent
 
