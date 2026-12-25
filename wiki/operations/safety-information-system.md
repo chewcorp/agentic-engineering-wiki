@@ -1,0 +1,16 @@
+---
+type: concept
+title: Safety Information System
+description: Maintain a deliberate information system about the state of agent-fleet safety so those directing the fleet work from one accurate, shared process model rather than reconstructing it each time.
+sources:
+- title: 'Engineering a Safer World: Systems Thinking Applied to Safety'
+  resource: 'Engineering a Safer World: Systems Thinking Applied to Safety (Nancy G. Leveson), ch. 13, sections 13.2.3–13.2.9 & 13.3 (pp. 423–443)'
+---
+
+Leveson (*Engineering a Safer World*, ch. 13, §13.2.7) reports Kjellén's finding that an effective safety information system ranked second only to top-management concern among the variables discriminating safe from unsafe companies matched on other variables. Its function is to act as a source about the state of safety, keeping controllers' process models accurate and coordinated — in essence, a shared process model. Setting one up is costly, but the savings exceed the effort: Boeing's Lessons Learned Information System for commercial jet structural design, validated on the 757 and 767, achieved a tenfold reduction in corrosion and fatigue maintenance costs, while the 787 carbon-fibre problems illustrate the cost of lacking such institutional learning.
+
+Leveson lists the common inadequacies: improperly filtered or inaccurate data; no methods for analysing or summarising causal data; information not available to decision makers in a meaningful form; and long-term efforts dying when their champions move on, without management resources or leadership to sustain them.
+
+The contents she specifies: safety management plans for development and operations; the status of safety-related activities; the safety constraints and their underlying assumptions, including operational limitations; hazard analysis results and the tracking and status of all known hazards; performance audits and assessments; incident and accident investigation reports with their corrective actions; lessons learned and historical information; and trend analysis. Development-phase information (critical items, assumptions) feeds operations, informing maintenance prioritisation and audit design. Not everything belongs in one document — a central location of pointers suffices — and proprietary data must be protected when sharing with other companies or regulators.
+
+The wiki's application to agent fleets: the equivalent record is what lets the people directing agents work from one accurate model instead of reconstructing the fleet's state at every review. It holds the standing instructions in force and the assumptions and operational limitations behind them, the checks, gates and review procedures with their design basis, the record of known failure modes and their status, incident reports with the changes made and whether each change held, and trend summaries. Two of the listed inadequacies deserve particular attention for agent records: agent self-reports are filtered data by default and should be verified against actual state before they enter the record, and the record should be structured as pointers so information can be presented in the form each decision needs. The champion risk also transfers directly: maintain the record as a funded management responsibility, not one volunteer's project, or it dies with the role rotation.

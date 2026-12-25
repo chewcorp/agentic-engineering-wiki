@@ -7,6 +7,8 @@ description: >
   personally, as a continuing process tied to how the work is actually done,
   including teaching the agent to recognise when conditions have gone wrong.
 sources:
+  - title: 'Management 3.0: Leading Agile Developers, Developing Agile Leaders'
+    resource: 'Management 3.0: Leading Agile Developers, Developing Agile Leaders (Jurgen Appelo), ch. 4 (dump indexed as ch. 11)'
   - title: "High Output Management"
     resource: "Andrew S. Grove (1983, 2015 ed.), ch. 16"
   - title: "Observability in the AI-Native Era"
@@ -105,3 +107,6 @@ that data leaking to the other systems it talks to.
 Once training is under way, the trigger for each new lesson is usually a
 correction given more than once, which is
 [a repeated correction becoming a skill](../instructions/skill-as-repeated-correction.md).
+
+
+Appelo's Management 3.0 (ch. 4) reaches the same narrowing from the management side. Citing Buckingham and Coffman's First, Break All the Rules, it names four core activities of the manager as a catalyst: select people, set expectations, motivate them and develop them. Read for a director of agents, three of the four transfer and are owned elsewhere in this wiki — selecting the delegate (periodic delegate reselection), agreeing what the work must deliver and on which terms (results-over-methods assignment), and developing competence (this note) — while the fourth does not. Motivation, as that chapter defines it, is the activation or energization of goal-oriented behaviour: a state of a person's mind that a manager can encourage but not produce on demand, because there is nothing to program. Appelo’s account concerns human motivation. A director can shape an agent’s work through standing instructions, the brief and the harness, within the limits of the model and runtime. Appelo's chapter also records that process-maturity frameworks such as CMMI contain no people-management areas, which the SEI had to publish separately as the People CMM; the observation matters here as a scope reminder that building the agent's competence is a distinct work stream with its own owner, not a by-product of the frameworks that route and evaluate its work.
