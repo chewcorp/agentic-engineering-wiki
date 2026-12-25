@@ -6,6 +6,8 @@ description: >
   stream needs, so size the fan-out to the director's capacity, refuse work
   beyond it at the outset, and keep slack for the unexpected.
 sources:
+  - title: Critical thinking when agents do the work
+    resource: Critical thinking when agents do the work (Addy Osmani), Actually paying attention to what's generated
   - title: "High Output Management"
     resource: "Andrew S. Grove (1983, 2015 ed.), ch. 3 (Speeding Up the Line; Built-In Leverage: How Many Subordinates Should You Have)"
   - title: "Intelligent AI Delegation"
@@ -89,3 +91,5 @@ error detection, so human expertise becomes the scaling bottleneck. A stream wit
 long traces, or one that a reviewer must keep switching into, costs more span
 than its count suggests. That is the source's observation from its survey, not a
 measurement.
+
+Osmani uses *orchestration tax* for the gap between output volume and what a supervisor can responsibly accept. He describes using agents to flag items against agreed guidelines while reserving the final judgment for himself. If unchecked work accumulates, he suggests improving checks where they genuinely reduce review load or slowing dispatch. This is a practitioner heuristic without a quantified cost model.

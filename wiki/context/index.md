@@ -40,6 +40,7 @@
 * [Snippet Formatting Goals](snippet-formatting-goals.md) - A well-formatted prompt snippet is modular, natural in its document, brief, and inert — its token count doesn't shift when neighboring text changes.
 * [Static vs Dynamic Prompt Content](static-vs-dynamic-prompt-content.md) - Split always-on task clarification from per-instance context so instructions stay consistent while dynamic material can change every call.
 * [Structural Context Over Raw Dumps](structural-context-over-raw-dumps.md) - Conditioning agents on extracted semantic schemas and structured interfaces consistently outperforms dumping raw repository files or flat documents into the context window.
+* [Summary-Chain Input Hygiene](summary-chain-input-hygiene.md) - Keep relevant original evidence accessible when handing work between agents through summaries.
 * [Topic-Shift Context Truncation](topic-shift-context-truncation.md) - Drop prior conversation once the topic has moved on, using an inactivity threshold or a relevance-judging model to detect the shift.
 * [Valley of Meh](valley-of-meh.md) - The early-to-middle prompt region where in-context recency and lost-in-the- middle effects combine so context is used less effectively than at the edges.
 * [Write, Select, Compress, Isolate](context-write-select-compress-isolate.md) - Context management reduces to four moves: write state out, select what to load, compress what is loaded, and isolate work across sub-agents, sandboxes or partitioned state.
