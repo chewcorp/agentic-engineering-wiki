@@ -8,6 +8,8 @@ description: >
   contract.
 evidence: moderate
 sources:
+  - title: Critical thinking when agents do the work
+    resource: Critical thinking when agents do the work (Addy Osmani), Verification as a habit
   - title: "Improving Deep Agents with harness engineering"
     resource: "LangChain (Viv Trivedy), 17 Feb 2026 — https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering"
   - title: "Effective harnesses for long-running agents"
@@ -57,3 +59,5 @@ For agents that change live systems, the strongest version is that the system
 or its owner decides, not the agent: a repair is finished when an independent
 check confirms the system is serving again, as argued in
 [owner validation decides success](../evaluation/owner-validation-decides-success.md).
+
+Osmani emphasizes the reviewer’s responsibility for selecting a relevant executable check and inspecting its recorded result after the agent has had an opportunity to correct errors. This practitioner perspective on the same verification loop supplies no independent estimate of its effectiveness.
