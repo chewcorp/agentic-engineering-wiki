@@ -1,0 +1,17 @@
+---
+type: concept
+title: Leading Versus Ruling
+description: A director operates in two behavioural styles — leading by attraction and ruling by authority, both present at every layer — and the authority level at which they meet a delegate decides which is in play.
+sources:
+- title: 'Management 3.0: Leading Agile Developers, Developing Agile Leaders'
+  resource: 'Management 3.0: Leading Agile Developers, Developing Agile Leaders (Jurgen Appelo), ch. 15 (Chapter 8, "Leading and Ruling on Purpose")'
+evidence: moderate
+---
+
+A director of an agent fleet uses two behavioural styles, and mistaking them for a manager-versus-leader hierarchy misleads. Appelo, in Management 3.0 (book ch. 8), rejects the common framing that leaders outrank managers: leadership and governance are two sides of the same management coin. Leadership is power of attraction — delegates follow out of free will, and can follow different leaders for different causes. Ruling, which he also calls governance or administrative leadership, is power of authority — law-making, enforcement and sanctioning. His analogy is football: leaders play on teams; referees are rulers. A manager is both, and is usually the only party with the authority to staff, dissolve and re-place units. The book's argument is conceptual, drawn from complexity science and management practice rather than from measurement.
+
+Applied to a fleet: a complex system needs no single leader. A fleet can work better with several leaders per area of interest — one voice each for architecture, tooling or process — than with a monolithic lead agent. Citing Jonathan Whitty's analysis of project managers as often not the hubs of a team's social network, Appelo argues that emergent leaders are typically the hubs, and that the director's job with respect to them is twofold: cultivate such leadership by empowering others so they can lead (what Marion and Uhl-Bien call enabling leadership), while also ensuring emerging leaders follow the rules (the governance half). A director who is not the centre of the fleet's coordination network is not thereby failing.
+
+The two styles map onto authority levels. Acting as a ruler corresponds to the tell, sell and consult levels; acting as a leader corresponds to agree, advise and inquire; at full delegation the director is not involved as a leader at all. Empowerment can shift a director from predominantly ruling to primarily leading, but the level differs per activity — the same director may consult on staffing and only advise on architecture. Appelo adds two corrections the hierarchy framing obscures: the leading-versus-ruling balance exists at every management layer, not 'top leads, bottom rules'; and a director need not excel at both styles, because ruling well is already hard — a referee contributes by ruling well and refraining from leading.
+
+Underneath the distinction sits the book's operating principle: self-organizing systems create their own rules, so the manager tunes the constraints within which they self-organize — manage the system, not the people. For a fleet this means the director's standing work is setting boundaries, purposes and authority envelopes, and letting working behaviour emerge inside them, rather than issuing per-case directives. The styles remain distinct in mechanism even where one person exercises both: attraction gathers followers for a cause without sanction, authority makes and enforces rules without requiring consent, and the question for each activity is which of the two it calls for.

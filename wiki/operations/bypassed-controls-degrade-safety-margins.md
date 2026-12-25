@@ -1,0 +1,16 @@
+---
+type: concept
+title: Bypassed Controls Degrade Safety Margins
+description: Bypassing a safety-critical control without equivalent assurance can erode the safety margin. Reassess the affected risks before resuming work.
+sources:
+- title: 'Engineering a Safer World: Systems Thinking Applied to Safety'
+  resource: 'Engineering a Safer World: Systems Thinking Applied to Safety (Nancy G. Leveson), ch. 11 (secs. 11.6-11.7)'
+---
+
+In the Citichem accident scenario Leveson constructs in *Engineering a Safer World* (ch. 11), safety margins eroded through a series of bypasses, and the erosion itself went unnoticed. Unit 7 was started with non-operational safety equipment and continued operating with failed safety devices; nobody noticed the degradation. Under production pressure and unaware of the water found in tank 701, the operations manager ordered the level indicator temporarily removed from spare tank 702 so it could be placed on 701, assessing the emergency risk as low — with no spare in stock and a two-week delivery lead time. Leveson notes that "lots of accidents in the chemical industry (and others) involve unsafe workarounds."
+
+Her recommendations ask what made the bypasses possible rather than who blundered: what risk and safety analyses and training existed; what policies governed disabling safety-critical equipment; whether safety-critical parts being out of stock was itself a decision. And two kinds of event should each have triggered hazard analysis and management of change before work continued: startup of a previously shut-down unit, and temporary removal of safety-critical equipment.
+
+The agent-system shape of this is easy to recognise: a guardrail turned off just for this run; a verification step handed to a cheaper stand-in tool while the real one is fixed; a paused workload resumed against a configuration that has changed since it was paused; work continuing after the check that gated it has started failing. When the control is safety-critical and the alternative lacks equivalent assurance, the change can reduce the margin the operation depends on.
+
+The transferred discipline is to treat a change affecting a safety-critical control as the event that demands a look: before work resumes on a bypassed control or a stand-in part, the margin gets re-assessed deliberately, rather than answered in the moment by whoever is under pressure — the plant manager's "risks are acceptable, considering the benefits" is exactly the judgment the scenario shows pressure distorting. The recommendation that policies govern disabling safety-critical equipment puts that decision in a rule made before the pressure arrives. Margins also erode through resources rather than bypasses: corporate accepted higher production without the resources to do it safely, over the plant manager's objection that it would cut safety margins below adequate. Two neighbouring ideas elsewhere in the wiki sharpen the contrast: a control removed deliberately, on a small reversible case, with a stated measure, is a trial retirement; an in-place control that turns out not to be working is a measurement problem — both distinct from the undocumented bypass this note is about.
