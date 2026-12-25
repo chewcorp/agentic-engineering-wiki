@@ -1,0 +1,24 @@
+---
+type: concept
+title: Agent Safety Control Structure
+description: Design the governance structure over agent behaviour by giving a named role responsibility for it, keeping that role independent of delivery pressure yet influential in decisions, and anchoring its standards outside the projects they constrain.
+sources:
+- title: 'Engineering a Safer World: Systems Thinking Applied to Safety'
+  resource: 'Engineering a Safer World: Systems Thinking Applied to Safety (Nancy G. Leveson), ch. 13, sections 13.2.3–13.2.9 & 13.3 (pp. 423–443)'
+---
+
+Leveson (*Engineering a Safer World*, ch. 13, §13.2.6) describes how to design a safety control structure — called a safety management system in some industries, with ICAO standards in civil aviation. There is no single right design; the general principles for safe control loops apply, and organisational culture shapes what is practical. The design rules come from accident analysis:
+
+**"Making everyone responsible for safety is a well-meaning misunderstanding."** Learned from the 1950s ICBM programs, where treating safety as everyone's responsibility produced many interface incidents: someone must be assigned responsibility for ensuring the goals are achieved.
+
+**Isolation is the opposite error.** Parking safety in a quality-assurance or staff group is "the worst place for it": it implies after-the-fact auditing and reduces the function's stature and influence.
+
+**Integration with independence.** The Columbia Accident Investigation Board found that successful high-risk-technology organisations give their technical and safety engineering organisations ownership of determining, maintaining and waiving technical requirements "with a voice that is equal to yet independent of Program Managers" who are governed by cost, schedule and mission goals. NASA's centralisation of system safety in quality assurance, matrixed to other parts of the organisation, was plausibly a major factor in the pre-Columbia safety-culture decline — the function was neither fully independent nor sufficiently influential.
+
+**Responsibilities at every level, and working groups as the middle path.** Safety responsibilities are assigned at each level (for example, corporate policy and monitoring of the control structure itself). Safety working groups avoid the two extremes of oversight — "getting into bed" with the project, losing objectivity, or backing off too far, losing insight — as in the Aegis combat system's top-level System Safety Working Group chaired by the Navy's safety principal with prime-contractor participation, plus lower-level groups.
+
+**The oversight-to-insight transition.** A surprisingly large percentage of recent aerospace accident reports implicate the move from prescriptive management control to management by objectives, often implemented merely as personnel and budget reduction, without assuring that anyone remained responsible for specific critical tasks.
+
+Leveson's derived checklist of control-structure responsibilities (from her project experience and CAST-based accident recommendations) spans management, development and operations: policy and standards with enforcement; management-of-change requirements that cover the control structure itself, plus audits for unplanned change and migration; an easy-to-use problem-reporting system; communication channels for management risk awareness; independence of safety-relevant technical decisions from cost and schedule, with transparent conflict-resolution procedures; education with effectiveness feedback; and channels for surfacing complaints about malfunctioning parts of the control structure itself. Responsibilities are decomposed and spread across the structure, and each needs its associated authority, accountability, controls and feedback channels.
+
+The wiki's application to agent fleets: the same structural choice arises over who owns the governance of agent behaviour — standing instructions, approval gates, escalation routes and review cadence. Assign it to a named role rather than leaving it as everyone's responsibility, and do not delegate it wholly to a separate audit function that acts only after the fact. That role needs a voice on agent-behaviour decisions equal to delivery's, without being subordinated to the teams whose throughput it may curb, and its standards need anchoring outside those teams so short-term pressure cannot dilute them. Moving to management by objectives for agents — fewer prescriptive reviews, broader delegated authority — is safe only where each critical check still has an owner who is explicitly responsible for it.

@@ -1,0 +1,17 @@
+---
+type: concept
+title: Improvement of Daily Work
+description: Improvement of daily work must be reserved capacity with authority, because a process nobody deliberately improves degrades rather than staying static.
+sources:
+- title: 'The DevOps Handbook: How to Create World-Class Agility, Reliability, and Security in Technology Organizations'
+  resource: 'The DevOps Handbook: How to Create World-Class Agility, Reliability, and Security in Technology Organizations (Gene Kim, Jez Humble, Patrick Debois, John Willis, Nicole Forsgren), ch. 4, The Third Way: The Principles of Continual Learning and Experimentation; Part I Conclusion'
+evidence: moderate
+---
+
+Mike Rother's argument in Toyota Kata, carried in The DevOps Handbook (Kim, Humble, Debois, Willis, Forsgren), ch. 4, is that a process does not stay static when nobody works on it: absent deliberate improvement it degrades under entropy and chaos. The barrier in practice is usually not willingness but capacity and authority — teams commonly lack the ability to experiment with and change their own processes, so problems and technical debt compound. The handbook quotes Mike Orzen (Lean IT): "Even more important than daily work is the improvement of daily work."
+
+Two named practices give that capacity a shape. The first is explicitly reserved time in each development interval to pay down technical debt, fix defects and refactor. The second is the kaizen blitz, a period in which the people doing the work self-organize into teams and fix whatever problem they choose. Both presuppose that the operators of a process may change the process — the same grant a director makes when an agent may redesign how its work is done rather than only obey it.
+
+Applied to an agent fleet (the wiki's transfer; the handbook's cases are human operations): the recurring frictions of agent work — workarounds built around broken tools, flaky tests repeatedly retried, ambiguous specifications re-clarified on every run — are the same compounding waste, and they are fixed only if some capacity is reserved for doing so, whether through a standing scheduled interval or a self-organized cleanup pass. Automated sweep agents can carry the fixing, but the practice being described is the budget and the authority granted for it, not any particular mechanism.
+
+The handbook states the payoff as a widening of what becomes visible: as accumulated workarounds get fixed, ever-weaker failure signals can be found and addressed while they are still small and cheap. Its example is Alcoa under CEO Paul O'Neill (1987–1997): roughly 2% of a 90,000-person workforce was injured each year — about seven injuries a day — in an inherently high-risk process; O'Neill set a goal of zero injuries to employees, contractors and visitors and wanted to be personally notified within 24 hours of any injury, not to punish but to ensure learnings were captured and incorporated; the injury rate fell 95% over ten years, and as incidents dropped, reporting was extended to close calls, further improving an already transformed safety record. The handbook's technology parallel is postmortem practice that starts with customer-impacting incidents and later extends to team-impacting incidents and near misses. The corresponding fleet practice is to widen review scope as severe cases shrink: near misses and small recurring frictions, once the big failures are handled, are the cheap early signal.
