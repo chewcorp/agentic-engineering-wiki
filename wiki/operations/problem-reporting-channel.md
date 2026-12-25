@@ -1,0 +1,16 @@
+---
+type: concept
+title: Problem-Reporting Channels
+description: Route safety-relevant anomalies through a named reporting channel to a designated engineering or safety investigator.
+sources:
+- title: 'Engineering a Safer World: Systems Thinking Applied to Safety'
+  resource: 'Engineering a Safer World: Systems Thinking Applied to Safety (Nancy G. Leveson), ch. 11 (secs. 11.6-11.7)'
+---
+
+In the Citichem accident scenario Leveson constructs in *Engineering a Safer World* (ch. 11), the maintenance worker found water in tank 701, a tank used for a water-reactive chemical, and the finding went nowhere useful. The maintenance manager protested unsafe orders to the plant manager but never conveyed the specific hazard, because no one held specified responsibility for investigating hazardous events — such a role might not exist at all — and because problem-reporting ran on chance meetings and informal channels. The plant manager started the unit with non-operational safety equipment; the maintenance manager had not conveyed the water finding. Corporate management lacked a proper process-safety management system.
+
+Leveson's recommendations from the scenario: a hazardous condition should trigger an in-depth investigation before the affected process restarts; the investigation should belong to designated engineering or safety-engineering staff with process-safety responsibility, not to whoever happens to hear the news; and the people performing safety-critical operations should have the skills, knowledge and physical resources — including rest — that the operation needs.
+
+The scenario suggests an analogy for directing agent fleets. When an agent or its operator notices a safety-relevant anomaly mid-run — a check behaving oddly, a tool returning results that do not fit, input that looks tampered with — the design question is where that observation goes. If the only outlet is a remark to whoever is available, a comparable information-flow failure could occur: the specific condition never reaches a role whose job is to investigate it, and the work continues on the reporter's in-the-moment judgment that it is safe to continue. A working setup instead names, in the agent's standing instructions, the conditions that count as reportable; gives reports a named destination; makes the report carry the specific observation rather than a generalized protest; and routes it to a designated engineering or safety investigator. If production incentives threaten impartial inquiry, consider an investigator independent of that production chain.
+
+Two companion disciplines keep the channel honest. The recipient investigates the condition rather than accepting a plausible explanation for it and moving on — the water was explained away as condensation, not rain — and past safety in an unchanged-looking configuration is not taken as evidence of current safety. The channel also needs its own budget, so a burst of anomalies cannot flood the people who would review them, and once a report opens an investigation, an agent can carry the reconstruction of what was tried and what failed.

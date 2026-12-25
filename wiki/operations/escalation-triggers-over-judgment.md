@@ -1,0 +1,14 @@
+---
+type: concept
+title: Specify Escalation Triggers, Not Situational Judgment
+description: For safety-critical handoffs under pressure, state when to escalate, who receives the escalation and how to handle exceptions.
+sources:
+- title: 'Engineering a Safer World: Systems Thinking Applied to Safety'
+  resource: 'Engineering a Safer World: Systems Thinking Applied to Safety (Nancy G. Leveson), ch. 11 (secs. 11.6-11.7)'
+---
+
+Leveson's analysis of the tank-overflow accident (*Engineering a Safer World*, ch. 11) states the principle directly: "If there is a potential for operators to make poor decisions in safety-critical situations, then they need to be provided with the criteria to make such a decision. Expecting operators under stress and perhaps with limited information about the current system state and inadequate training to make such critical decisions based on their own judgment is unrealistic. It simply ensures that operators will be blamed when their decisions turn out, in hindsight, to be wrong."
+
+She documents the behavioral regularity behind the need for criteria. The operators first tried to diagnose and repair the flow problem themselves, and only considered emergency response much later; the evacuation horn went off 31 minutes after the gas alarm. Trying to fix the problem before calling for help is, she writes, the normal human response — the everyday analogue is handling a small kitchen fire oneself rather than dialing the emergency number, and past successes reinforce the tendency. A company safety policy in the case asked "any employee" to "assess the situation and determine what level of evacuation," adding "when in doubt, evacuate." She finds two flaws. First, responsibility assigned to everyone is held by no one: everyone may assume someone else will take the initiative and absorb any blame for a false alarm, so responsibility, authority and accountability must rest with a specific holder, with backup procedures. Second, unless procedures clearly instruct the emergency response, the diagnose-first tendency wins, and overloaded people especially will try to understand what is happening before raising the alarm — so policies must specify exactly when the alarm or escalation is required, rather than leaving it to personnel to "evaluate the situation."
+
+For a high-risk agent handoff under time pressure, the wiki proposes naming an observable trigger, the escalation recipient and the owner responsible for acting. Specify a fallback if the recipient cannot respond. Preserve room for judgment when an unexpected hazard falls outside the stated criteria.
