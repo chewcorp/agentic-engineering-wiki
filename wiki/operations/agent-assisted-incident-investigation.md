@@ -1,0 +1,17 @@
+---
+type: concept
+title: Agent-Assisted Incident Investigation
+description: An agent invited into a live incident collaboration thread reconstructs what responders tried and what failed, correlates evidence across telemetry sources and recent changes, and recommends next steps while the responder keeps the decision.
+sources:
+- title: Observability in the AI-Native Era
+  resource: Observability in the AI-Native Era (Hilliary Lipsig, Andreas Grabner, Robert Rati), ch. 6 (Defining personas; From manual pull to automated push; Reactive to proactive operations)
+evidence: moderate
+---
+
+This is the reactive stage of agent-assisted operations as presented in a practitioner book on observability in the AI-native era (Lipsig, Grabner and Rati, ch. 6), told through a worked scenario rather than a measured study. A site reliability engineer is added to a hundred-plus-message chat thread about a premium customer unable to open an accounts page, and invites an AIOps agent into the thread.
+
+**What the thread analysis reconstructs.** Before gathering any new evidence, the agent reads the collaboration history and puts on record what responders already tried and what failed: a feature release rolled out the previous afternoon, reports of slow responses and HTTP 500s from a customer roughly seventy-five minutes later, a rollback performed by the team that did not resolve the problem. An agent that reconstructs what responders tried, what failed, and which evidence a new responder needs keeps the incoming responder from re-running the investigation the thread already contains.
+
+**Cross-source correlation beyond the thread.** The agent's findings go past what the conversation holds, combining recent code changes, per-customer usage history, exception stack traces and telemetry configuration into one view. In the scenario these findings include that the affected customer had not opened the accounts page for twenty-four days, so the customer's problem may predate the release the team had assumed was the cause; that two other pull requests had touched the same page; and that one of those pull requests changed the telemetry collector's processing rules, creating a dedicated metric for the database-connection timeouts behind the HTTP 500s while removing full exception-detail logging. The narrative's stated cause of the miss is that the human team focused on exception analysis in logs and never investigated the new metric, which appeared on no SLO dashboard. Read as illustration rather than as a measured finding, the scenario shows two things: changes made to telemetry can themselves narrow what the next responder can see, and the agent's contribution is holding the thread, recent changes and metric history together long enough to notice which evidence contradicts the team's working theory.
+
+**Recommendation with the decision kept human.** The agent's output is a diagnosis with recommended actions — re-investigate the database connection issue, revert the telemetry-changing pull request to restore exception detail, and enable live debugging for live stack traces with variables — while the site reliability engineer still makes the ultimate decision. The book frames the agent's contribution as automating thread analysis, multi-source insight gathering and next-step recommendations, not as taking actions. The example illustrates a possible division of work. It provides no empirical test of agent reliability or rule for when an agent may act autonomously.
