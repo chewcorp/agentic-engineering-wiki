@@ -3,6 +3,8 @@ type: concept
 title: Hindsight Bias in Failure Analysis
 description: Words like 'could have' in a post-failure analysis are retrospective judgments, so the analyst's job is to explain why actors acted as they did, measuring what was observable to them at the time rather than what was retrievable after the fact.
 sources:
+- title: The Field Guide to Understanding 'Human Error'
+  resource: The Field Guide to Understanding 'Human Error' (Sidney Dekker), ch. 2
 - title: 'Engineering a Safer World: Systems Thinking Applied to Safety'
   resource: 'Engineering a Safer World: Systems Thinking Applied to Safety (Nancy G. Leveson), ch. 11 (secs. 11.6-11.7)'
 ---
@@ -14,3 +16,9 @@ The analyst's role, in her account, is to record what people did — that part i
 Leveson cites Dekker's distinction as the tool that keeps the explanation honest: **data availability** is what can be shown to have been physically available somewhere in the situation; **data observability** is what was observable given the features of the interface the person was working through and the multiple interleaving tasks, goals, interests and knowledge of the person looking at it.
 
 For an agent failure the distinction relocates the question. After a run goes wrong, the interesting question is rarely whether the information was *somewhere* in the agent's reach — in its context, its retrieval store, its transcript — but whether it was *observably* there, through the interface the harness gave it and under everything the agent was juggling at that step. "It was in the transcript" explains nothing about why the agent acted as it did, any more than "the gauge read zero at some point" explains why an operator did not see it. This is the stance behind writing causal statements for agent failures that name a preceding cause a fix can reach instead of a verdict, and behind preferring to fix the environment rather than telling the agent to try harder.
+
+Dekker (ch. 2) distinguishes several ways an outcome can reshape a review. Knowing the ending can make a branching sequence look inevitable. Outcome bias makes the same choice look worse after a greater loss. The scale of that loss can also tempt reviewers to assume an equally large initial mistake.
+
+An imagined alternative can suggest a useful test without explaining the original choice. Dekker contrasts judgments about what people should have done with accounts that reconstruct the signals they encountered and how they understood them at the time. Labels such as carelessness can obscure precisely what the investigator needs to explain.
+
+A possible application to agent reviews is to inspect the inputs available at the decision point before reading the eventual result. Distinguish an alternative that was accessible then from one a reviewer discovered later. Check what the trace supports before drawing conclusions about why a particular action occurred.
