@@ -8,6 +8,8 @@ sources:
     resource: "L. David Marquet, ch. 14 (\"A New Ship\": thinking out loud; the language for doubt and uncertainty; monitoring the level of discussion)"
   - title: "Turn the Ship Around!"
     resource: "L. David Marquet, ch. 11 (\"I intend to ...\": announcing a planned action with its reasons before taking it; the captain's \"Very well\")"
+  - title: "Leadership is Language"
+    resource: "Leadership is Language (L. David Marquet), introduction"
 ---
 
 Marquet's submarine crew had a formal language for reporting, and it left no
@@ -100,3 +102,5 @@ approver](../security/agent-persuades-approver.md)). Reversibility sets the use:
 a short window suits a reversible step, while an irreversible one needs a gate
 that blocks, as [reversible agent actions](../harness/reversible-agent-actions.md)
 requires.
+
+In a later account, Marquet describes an agreement with his officers to announce what they planned to do rather than wait for a new order. He argues that expecting compliance alone can propagate errors without eliciting independent judgment. This supports testing a supervision format in which an agent announces a proposed action and its reasoning; whether it may proceed remains governed by its explicit authority, not by the announcement. Marquet reports improved outcomes from his command, but this is not evidence of the effect of wording alone.

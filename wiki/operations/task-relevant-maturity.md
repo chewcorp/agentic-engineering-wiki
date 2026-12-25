@@ -16,6 +16,8 @@ sources:
     resource: "Tomašev, Franklin, Osindero (Google DeepMind), arXiv:2602.11865, §2.3 Delegation in Human Organizations (Trust calibration); §4.6 Trust and Reputation"
   - title: "Smart but Scattered"
     resource: "Peg Dawson, Richard Guare, ch. 5 (Executive Skills in the Workplace: very small plans; a plan is ready to expand near 80 percent success; lower success means reduce scope or improve cues)"
+  - title: "The Art of Action"
+    resource: "The Art of Action (Stephen Bungay), ch. 3"
 ---
 
 Grove argues there is no single best management style. The variable that
@@ -139,3 +141,5 @@ with the wrong shape or an unclear completion criterion are fixed in the
 environment, as [fix the environment, not the output](../instructions/fix-the-environment-not-the-output.md)
 describes. Only failures that persist after the cues are right say something about
 the agent's competence on the task.
+
+Bungay interprets a historical organisational reform as an attempt to improve decision speed by developing people able and authorised to exercise judgment, rather than relying solely on central direction. As an analogy for agent supervision, when response delay matters, test the delegate's task competence, improve its preparation and define the decisions it is permitted to make. This does not give an agent authority to bypass instructions or approval gates. The historical case does not establish that process controls are ineffective in agent systems.

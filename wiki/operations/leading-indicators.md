@@ -11,6 +11,8 @@ sources:
     resource: "Andrew S. Grove (1983, 2015 ed.), ch. 2 (Indicators as a Key Tool, The Black Box, Controlling Future Output)"
   - title: "AI Agents"
     resource: "AI Agents (Koenigstein), ch. 7, Monitoring Your Agents (Table 7-2 and the monitoring-granularity sidebar)"
+  - title: "Engineering a Safer World: Systems Thinking Applied to Safety"
+    resource: "Engineering a Safer World: Systems Thinking Applied to Safety (Nancy G. Leveson), ch. 12, §12.4–12.8, pp. 400–414"
 ---
 
 Grove treats any production-like activity, administrative work included, as a
@@ -84,3 +86,5 @@ against its own prediction. For an agent fleet, the forecast feeds
 [planning](planning-as-gap-reconciliation.md) and the director's
 [span of control](span-of-control.md); the indicators are what the agents
 report at each [scheduled review](scheduled-review-cadence.md).
+
+Leveson (§12.6) cautions against urging operators to watch for vaguely defined weak signals whose importance may only become obvious after a loss. She instead argues for hazard education that helps operators recognise meaningful precursors. An agent-supervision analogue is to investigate suspected warning patterns against failure and non-failure runs before using them to steer work. This is a proposed application, not evidence that any particular agent signal predicts failure.
