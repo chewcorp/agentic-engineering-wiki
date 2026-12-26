@@ -15,6 +15,8 @@ sources:
     resource: 'Tomašev, Franklin, Osindero, arXiv:2602.11865, §5.4 Social Intelligence'
   - title: "Leadership is Language"
     resource: "Leadership is Language (L. David Marquet), ch. 8"
+  - title: "Turn the Ship Around!"
+    resource: "Turn the Ship Around! (L. David Marquet), ch. 26"
 ---
 
 The authority gradient is a term from aviation, and the framework's source notes that
@@ -72,3 +74,5 @@ Marquet's industrial accident example describes a delay in initiating a last-res
 
 
 The same preprint's §5.4 proposes a complementary decision boundary: challenge a recognized human error, but accept a valid override, adjusting the response to task criticality. Distinguish an unresolved ambiguity from an explicit decision by an authorized person. A proposed agent protocol is to explain the concern, ask when intent is ambiguous, and record a valid override rather than continue resisting a settled decision. This is a design proposal, not measured evidence; [agent-mediated delegation and team cohesion](agent-mediated-delegation-and-team-cohesion.md) preserves the broader interpersonal context.
+
+Marquet describes another incident in which a junior crew member challenged a mistaken instruction and the commanding officer stopped to reassess the available evidence. He treats the ability to question an incorrect order as part of operational resilience rather than a failure of obedience. For agent supervision, test whether a delegate can flag contradictory evidence before an action, and whether the authorised decision maker has a practical way to reconsider it. Do not confuse this channel with permission to disregard valid instructions or bypass a required control. The source offers an illustrative command experience, not an agent experiment.
