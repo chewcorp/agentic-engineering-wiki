@@ -11,6 +11,10 @@ sources:
     resource: "Reed Hastings, Erin Meyer (2020), ch. 2 part 1 (candor starts with feedback to the boss: the higher the rank, the less feedback arrives)"
   - title: "Turn the Ship Around!"
     resource: "L. David Marquet, ch. 11 (the two-thirds EPM order: an officer who knew the order was wrong carried it out)"
+  - title: 'Intelligent AI Delegation'
+    resource: 'Tomašev, Franklin, Osindero, arXiv:2602.11865, §5.4 Social Intelligence'
+  - title: "Leadership is Language"
+    resource: "Leadership is Language (L. David Marquet), ch. 8"
 ---
 
 The authority gradient is a term from aviation, and the framework's source notes that
@@ -63,3 +67,8 @@ objection, such as the decline condition in the brief or a reviewer it can call,
 is what separates a delegate that complies from one that can say no, which is the
 design point this note argues for. The evidence is one anecdote from a memoir, so
 it illustrates the mechanism rather than measuring it.
+
+Marquet's industrial accident example describes a delay in initiating a last-resort intervention amid permission requirements. He argues that hierarchical pressure can inhibit initiative in an emergency. The account does not establish that the intervention was obviously appropriate to each actor at every moment or that the delay alone caused the outcome. For agent operations, define who may trigger a safe stop, when escalation is required and how to communicate disagreement; a concern does not create authority to take an otherwise unapproved action.
+
+
+The same preprint's §5.4 proposes a complementary decision boundary: challenge a recognized human error, but accept a valid override, adjusting the response to task criticality. Distinguish an unresolved ambiguity from an explicit decision by an authorized person. A proposed agent protocol is to explain the concern, ask when intent is ambiguous, and record a valid override rather than continue resisting a settled decision. This is a design proposal, not measured evidence; [agent-mediated delegation and team cohesion](agent-mediated-delegation-and-team-cohesion.md) preserves the broader interpersonal context.

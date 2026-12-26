@@ -5,6 +5,8 @@ description: A safety program does not end when a system is declared operational
 sources:
 - title: 'Engineering a Safer World: Systems Thinking Applied to Safety'
   resource: 'Engineering a Safer World: Systems Thinking Applied to Safety (Nancy G. Leveson), ch. 12, §12.1–12.3, pp. 391–400'
+- title: 'Engineering a Safer World: Systems Thinking Applied to Safety'
+  resource: 'Nancy G. Leveson, ch. 2, Table 2.1 (old vs. new assumptions)'
 ---
 
 Leveson observes that in some industries safety is treated as a development-phase activity: once a system is declared operational, its safety organizations lose influence and resources. As an example, the Challenger report's chapter "The Silent Safety Program" describes the Shuttle's safety, reliability and quality organizations being reduced and reorganized after the orbital flight test phase, on the premise that less safety activity would be needed in "routine" operations. Her position is that system safety does not stop after development — it is just getting started — and that the operational phase may need the safety program even more than development did (Engineering a Safer World, ch. 12, §12.1, p. 391).
@@ -24,3 +26,5 @@ Leveson writes about engineered systems. By analogy, an agent that passes design
 - failure modes that only appear in operation, which design-time testing never covered.
 
 Review changes in proportion to the risk and the assumptions they affect. Decide what monitoring or testing those changes warrant.
+
+Leveson's comparison of assumptions in Table 2.1 distinguishes component reliability from system safety and argues that systems can move toward higher-risk conditions over time. Applied to agent work, a proposed operational check is to look for changes in permissions, task context, tool behavior or oversight that invalidate prior safety assumptions, even when the completion or check-pass rate appears healthy. This is an analogy from systems safety, not measured evidence about agent systems. The point is complementary to [blameless learning review](blameless-learning-review.md): investigate the conditions that contributed instead of treating a single actor's mistake as an explanation.
