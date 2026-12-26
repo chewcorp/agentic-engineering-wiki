@@ -7,6 +7,8 @@ evidence: weak
 sources:
   - title: "Management 3.0: Leading Agile Developers, Developing Agile Leaders"
     resource: "Jurgen Appelo, ch. 16 (Align Constraints II: constrain quality; the Iron Square; managers get what they measure)"
+  - title: "Software Engineering at Google"
+    resource: "Software Engineering at Google (Titus Winters, Tom Manshreck, Hyrum Wright, eds.), ch. 8 (Leading at Scale)"
 ---
 
 Appelo starts from a triangle that most project management is taught with: scope,
@@ -52,3 +54,5 @@ are the natural home for the quality bar. Delivering a result well is a differen
 produces it, which [skill and discipline scored apart](skill-and-discipline-scored-apart.md)
 keeps separate. The quality bar belongs in the brief, and the routine belongs in
 the instructions the agent reads.
+
+The leading-at-scale chapter reports that richer Google Search results incurred both serving-capacity and user-latency costs, while improvements in result usefulness could be undermined by slower delivery. Periodic latency remediation did not keep the problem from returning. The authors describe making the three competing objectives visible and using measured engagement effects to guide subsequent launch decisions. An agent-work analogue is to account for quality, latency and resource use together, rather than treating latency as a hidden cost of a quality improvement or optimising their composite without showing the components. Make a bounded, reversible decision when the evidence is sufficient, then re-evaluate its measured effects. This illustrates a particular human-engineering case, not a universal tradeoff law or proof of an optimal model selection policy.
