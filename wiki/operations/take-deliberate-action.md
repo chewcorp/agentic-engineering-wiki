@@ -5,6 +5,8 @@ description: Making the intended action visible before a consequential tool call
 sources:
 - title: Turn the Ship Around!
   resource: Turn the Ship Around! (L. David Marquet), ch. 16
+- title: "Leadership is Language"
+  resource: "Leadership is Language (L. David Marquet), ch. 3"
 ---
 
 L. David Marquet's submarine book describes one mechanism to make work deliberate rather than automatic: prior to any action at the interface with the machine — a valve, a pump, a switch — the operator pauses, vocalises and gestures toward what he is about to do, and executes only after that pause. The purpose is to eliminate automatic mistakes: running a procedure on autopilot and engaging attention only after the act. Marquet reports it as the single most powerful mechanism he implemented for reducing mistakes.
@@ -20,3 +22,5 @@ One possible adaptation for agents is to expose the intended operation, target a
 Marquet also notes an adoption cost. His nuclear-trained crew accepted the discipline readily because their training already taught point-and-shoot deliberation, while the rest of the crew resisted it.
 
 The evidence here is a practitioner memoir reporting one crew's experience and one inspection result, with no controlled comparison, so claims about effect size other than the author's own report are not available.
+
+Marquet uses a public awards-presentation error to distinguish carrying out a rehearsed task from deciding whether that task is appropriate when an unexpected input appears. He describes a case where the people with relevant information did not have an effective way to request a pause from those directing the process. A possible agent-work adaptation is to allow a delegate to suspend a step and surface conflicting evidence before executing it, rather than treating a check or delay as failure. This interpretation does not establish that a long successful record necessarily suppresses verification.
