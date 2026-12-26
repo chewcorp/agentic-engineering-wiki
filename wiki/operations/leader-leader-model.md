@@ -7,6 +7,8 @@ sources:
   resource: Turn the Ship Around! (L. David Marquet), ch. 2
 - title: Turn the Ship Around!
   resource: Turn the Ship Around! (L. David Marquet), introduction
+- title: Leadership is Language
+  resource: Leadership is Language (L. David Marquet), introduction
 evidence: moderate
 ---
 
@@ -27,3 +29,5 @@ He names two reasons the structure holds. The first is short-run effectiveness: 
 The cost of both appeals shows on a horizon of years, three to ten in his estimate: people who are treated as followers treat others as followers when it becomes their turn to lead, and the organisation's untapped potential is spent without anyone seeing it happen, because by the time the loss is visible the people have moved on to new jobs. His chapter therefore turns measurement into the design lever. The questions he poses to the reader are whether people are rewarded for what happens after they transfer and for the success of their people, what a performance drop immediately after a leader's departure really says about that leader's leadership, and what can be done to incentivize long-term thinking.
 
 For agent work, close supervision may improve a short-run result without improving independent capability. Compare similar tasks with and without discretionary interventions in a safe test, keeping required safeguards in place. Record the help each task needed as well as the result. Marquet’s estimate concerns human organisations and offers no timetable for agent performance.
+
+In the introduction to a later book, Marquet describes a related issue in terms of language and the rhythm of work. A manager can repeatedly press for execution without allowing reconsideration, or repeatedly reopen decisions without allowing progress. He proposes shifting between focused action and deliberate review, framing the work as improvement rather than a test of personal worth, and making uncertainty discussable rather than demanding certainty. His proposed playbook also addresses pace, collaboration, commitment, completion criteria and connection between colleagues. For agent work, distinguish a bounded execution interval from a decision or review interval: specify when the next check is needed and what completion means, and avoid reopening a settled decision without relevant new evidence. Give a delegate room to explain uncertainty within its authorised scope. This is a proposed coordination analogy; the book's reported organisational changes do not isolate an effect of wording or establish an optimum action-review cadence for agents.

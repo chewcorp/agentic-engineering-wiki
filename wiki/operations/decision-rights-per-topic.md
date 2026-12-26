@@ -4,6 +4,8 @@ title: Decision Rights Set Per Topic
 description: >
   Set how far an agent decides each kind of decision on its own, on a scale from the director deciding and announcing to the agent deciding and only reporting, and set that level topic by topic rather than once for the whole agent, since the right level depends on the decision, not only on the agent's competence.
 sources:
+  - title: Turn the Ship Around!
+    resource: Turn the Ship Around! (L. David Marquet), ch. 27
   - title: "Management 3.0: Leading Agile Developers, Developing Agile Leaders"
     resource: "Jurgen Appelo, ch. 14 (How to Empower Teams: the seven levels of authority per topic; authority level and maturity level as separate scales; the individual-versus-team dimension)"
   - title: "Turn the Ship Around!"
@@ -122,3 +124,16 @@ Marquet's phrase for this is to move authority to the information rather than
 moving the information up to the authority. The design choice is treated from
 Appelo's side in [decide where the information is](decide-where-the-information-is.md),
 which sets out what the director keeps and what the agents decide locally.
+
+
+## Choose the topics by tracing where excellence is created
+
+Marquet closes Turn the Ship Around! (ch. 27) with an exercise for organizations moving toward leader-leader, and it can be read as a way to choose which topics get a decision level at all, rather than starting from an inventory of decisions. His steps are: identify where excellence is created in the organization, in its internal processes and its interface processes, with the two key interfaces generally being the customer and the physical world; work out what decisions the people responsible for those interfaces need to make to achieve excellence; and understand what it would take for those people to make those decisions.
+
+Read as an analogy for an agent fleet, the two interfaces are the surfaces where the agent's work meets the outside: the user or customer it serves on one side, and the systems or environment it acts on — the counterpart of Marquet's physical world — on the other. The exercise then suggests an order of work: attend to decision levels for the topics at those interfaces first, and enumerate the decisions the agent actually needs to make there, rather than only the ones a director happens to think of when writing the authority contract. This is the wiki's application to agents, not a claim the book makes about them.
+
+## Pair the level with responsibility for its consequences
+
+Marquet describes what it takes for the people at the interfaces to make those decisions as typically the intersection of the right technical knowledge, a thorough understanding of the organization's goals, the authority to decide, and responsibility for the consequences (ch. 27). The first two are the competence and clarity worries this note already gathers from earlier chapters, and the third is the decision level itself. The fourth is the addition: he treats being answerable for what the decision produces as part of what it takes for the level to work, not as a separate arrangement made afterwards.
+
+For an agent, the analogue is that a topic moved up a level should also move the reporting of that topic's outcomes into the agent's record, so the widened authority and the accountability for its results are set together; a level raised without that pairing leaves open who answers for what the agent decided. This is the wiki's application to agents, not a claim the book makes about them.
