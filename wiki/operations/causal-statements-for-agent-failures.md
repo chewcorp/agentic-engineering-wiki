@@ -13,6 +13,8 @@ sources:
     resource: "Sidney Dekker, ch. 8 (Abandoning the Fallacy of a Quick Fix; the list of hindsight-laden language)"
   - title: "RCA2: Improving Root Cause Analyses and Actions to Prevent Harm (Version 2)"
     resource: "National Patient Safety Foundation, § I. Identifying and Classifying Events: Blameworthy Events; § III. Why Is “Human Error” Not an Acceptable Root Cause?"
+  - title: "The Field Guide to Understanding 'Human Error'"
+    resource: "Sidney Dekker, preface (discussion of Fitts and Jones, 1947)"
 ---
 
 When an agent failure is worth investigating, the review should end with a causal statement, which says why the failure happened in a form that someone can act on. The RCA2 guide gives a format and five rules for writing one. This note applies them to agents. The guide's examples are about clinical work, so the agent examples are the wiki's inference, and the evidence rating reflects that.
@@ -64,3 +66,5 @@ Leveson's chapter on audits makes the same point for audits: they should aim at 
 ## Where the statement goes next
 
 The statement feeds the [decision on whether a lasting fix is warranted](decide-whether-a-lasting-fix-is-warranted.md). Finding a cause doesn't mean it has to be fixed. If a fix is warranted, [corrective action strength](corrective-action-strength.md) compares the options.
+
+Dekker's preface points to Fitts and Jones's 1947 study of cockpit controls, describing errors across experience levels that were associated with confusing controls and could be addressed through design. This is a secondary account of human interaction with equipment, not an experiment on agents. It suggests a testable question for an agent review: do failures recur in the same interface or tool arrangement across otherwise capable models, and does a targeted redesign change the observed error pattern? Treat the label attached to the error as the start of that investigation, not its explanation.

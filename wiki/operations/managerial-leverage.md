@@ -12,6 +12,8 @@ sources:
     resource: "Andrew S. Grove (1983, 2015 ed.), ch. 13 (Reviewing the Ace: improving the strongest performers as the highest-leverage review)"
   - title: "Turn the Ship Around!"
     resource: "L. David Marquet, ch. 1 (the Will Rogers attempt: reverting to personal control, becoming \"indispensable\")"
+  - title: "Software Engineering at Google"
+    resource: "Software Engineering at Google (Titus Winters, Tom Manshreck, Hyrum Wright, eds.), ch. 8 (Leading at Scale)"
 ---
 
 Grove defines a manager's output as **the output of the organization under
@@ -102,3 +104,7 @@ so the director sees the exceptions and a sample rather than the whole stream,
 which is the move [governance by exception](governance-by-exception.md) describes.
 Marquet's wider claim is that competence cannot rest with one leader; for a fleet
 it cannot rest with the director's attention either.
+
+## Protect the work only the director can do
+
+The leading-at-scale chapter describes management as identifying assumptions and resolving trade-offs in ambiguous work, assigning subproblems to owners and adjusting the arrangement after observing results. It favours teams defined by enduring responsibilities rather than one current product, with boundaries that can change as the work changes. A manager who personally completes every accessible task becomes a recurring bottleneck, even if that choice saves time for a single task; the authors advise developing other leaders and reserving time for strategy. They also describe the pressure created when success leads to additional responsibilities without additional people. A possible agent-work adaptation is to review which decisions genuinely require the director, make reversible assignments within verified capability, protect time for shared strategy and stop or defer discretionary work explicitly when capacity is exhausted. Required escalations and safety controls remain in force; the chapter's suggested management ratios are not validated capacity rules for agents.

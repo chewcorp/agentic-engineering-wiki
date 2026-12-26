@@ -6,6 +6,8 @@ description: >
 sources:
   - title: "No Rules Rules: Netflix and the Culture of Reinvention"
     resource: "Reed Hastings, Erin Meyer (2020), ch. 9 (\"lead with context, not control\"; the four preconditions: talent density, innovation rather than error prevention, loose coupling, high alignment)"
+  - title: "No Rules Rules: Netflix and the Culture of Reinvention"
+    resource: "No Rules Rules: Netflix and the Culture of Reinvention (Reed Hastings, Erin Meyer), conclusion"
 ---
 
 Hastings describes two ways a leader can steer people. Control means the boss
@@ -61,3 +63,5 @@ keep in view. So control is a cost to be paid only where one of the four
 conditions fails. The rest of the decision volume is handled by
 [governance by exception](governance-by-exception.md), where the director
 supervises the exceptions rather than each decision.
+
+The conclusion of No Rules Rules makes the choice local to the type of work. The authors describe keeping stringent checks in a company that otherwise favours discretion, including areas where mistakes threaten safety, confidentiality or financial reporting. They contrast repeatable production with exploratory work where variation and rapid redirection may be worthwhile; they caution that removing rules without the appropriate conditions is not the same as creating effective freedom. In an agent system, preserve mandatory controls for consequential work while testing whether low-risk exploratory work benefits from a wider authorised range of choices. Revisit the choice as risk, task and observed capability change. This is an analogy from a management account, not evidence that fewer checks universally improve agents.
