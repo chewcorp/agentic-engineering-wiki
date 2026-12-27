@@ -25,7 +25,10 @@ light mode, choosing the older fact by its timestamp and removing it, without a
 model call. Semantic compaction merges many small entries into one consolidated
 record, drops stale contradictions and keeps the newest timestamp, then deletes the
 originals. The book's advice is to compact when the store is noisy or too fragmented
-to inject efficiently.
+to inject efficiently. Deleting the originals leaves nothing to check a faulty merge
+against, and 2026 preprints report losses from both repeated rewriting and unreliable
+deletion, so weigh this step against [gated memory consolidation](gated-memory-consolidation.md)
+and [cost-sensitive memory expiry](cost-sensitive-memory-expiry.md).
 
 The identifiers need thought too. The book's examples generate short random hex
 identifiers, which can collide in principle. This is a non-issue for one store and a

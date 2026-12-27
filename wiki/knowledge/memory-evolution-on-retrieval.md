@@ -3,8 +3,8 @@ type: concept
 title: Memory Evolution on Retrieval
 description: >
   When a new memory links to existing neighbors, let those neighbors' own
-  context, tags, and connections update in response, so the memory graph gets
-  richer rather than merely bigger.
+  context, tags, and connections update in response, aiming for a memory graph
+  that gets richer rather than merely bigger.
 sources:
   - title: "A-Mem: Agentic Memory for LLM Agents"
     resource: "A-Mem (Xu et al.), §3.3"
@@ -38,9 +38,9 @@ now-redundant one, and decide per neighbor whether to actually rewrite its
 content or merely reinforce the new link without touching the text — not just
 "leave unchanged" versus "overwrite."
 
-The effect compounds over time: every new interaction can revise several
+The intended effect compounds over time: every new interaction can revise several
 existing notes' framing, not just add one more note to the pile, so the
-network's organization becomes progressively richer as new experience
+network's organization is meant to become progressively richer as new experience
 interacts with old notes — closer to how encountering a new example can
 sharpen how you remember several older, related examples, rather than simply
 appending the new example to a list. Contrast this with
@@ -48,3 +48,9 @@ appending the new example to a list. Contrast this with
 buffer of self-contained lesson entries, which never rewrites earlier entries
 in light of a later one — memory evolution is specifically the mechanism that
 lets earlier notes change, not just the newest one get appended.
+
+Repeated replacement carries a risk. A 2026 preprint on other LLM-consolidated
+memory banks found that continuous rewriting can degrade them below a no-memory
+baseline, so keep the original text and use
+[gated memory consolidation](gated-memory-consolidation.md) rather than assuming
+each revision improves the store.

@@ -32,7 +32,10 @@ trivial logs; and compression, which summarises episodes. Without a policy, memo
 becomes noisy, stale and contradictory, and expensive to inject back into the
 model. Because memory can also amplify an error, retention decisions and
 [validation before a durable write](validate-before-durable-memory-write.md)
-belong together.
+belong together. A policy is not a reason to run upkeep more often: frequent
+rewriting can degrade a store ([gated memory consolidation](gated-memory-consolidation.md)),
+and unreliable deletion can lose needed facts
+([cost-sensitive memory expiry](cost-sensitive-memory-expiry.md)).
 
 Strategies include [FIFO context eviction](fifo-context-eviction.md),
 [memory pressure eviction](memory-pressure-eviction.md),
