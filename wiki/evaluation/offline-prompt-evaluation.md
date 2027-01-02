@@ -9,6 +9,10 @@ sources:
     resource: "Prompt Engineering for LLMs (Berryman), ch. 4"
   - title: "TextGrad: Automatic Differentiation via Text"
     resource: "TextGrad (Yuksekgonul et al.), ch. 10 §E"
+  - title: "State of What Art? A Call for Multi-Prompt LLM Evaluation"
+    resource: "arXiv:2401.00595v3 (Mizrahi et al., TACL 2024), abstract, §1"
+  - title: "Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design"
+    resource: "arXiv:2310.11324v2 (Sclar et al., ICLR 2024), abstract"
 ---
 
 Because models are probabilistic, evaluate new prompts and harness changes
@@ -33,6 +37,15 @@ model migration from a multi-week manual re-review into a fast, legible
 decision: rerun it against the new release and read the pass-rate deltas,
 rather than rebuilding that judgment from scratch by hand every time a model
 ships.
+
+Score several equivalent versions of a prompt before you credit a gain to its
+meaning. Across 20 models and 39 tasks, Mizrahi et al. found that paraphrases
+of the same instruction changed both the scores and the ranking of models.
+Sclar et al. found the same for formatting that leaves the meaning alone, such
+as separators and casing: up to 76 accuracy points apart on LLaMA-2-13B in
+few-shot tasks, with the best format for one model a weak guide to the best
+for another. Both tested models from 2024 or earlier on benchmark tasks, so the
+size of the swing on a current model is for your own suite to show.
 
 Engage as much of the real [feedforward pass](../context/llm-application-feedforward-pass.md) as
 possible: mocking context gathering is sometimes necessary but risks missing
