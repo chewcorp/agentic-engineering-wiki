@@ -9,6 +9,10 @@ description: >
 sources:
   - title: "AI Engineering: Building Applications With Foundation Models"
     resource: "AI Engineering (Chip Huyen), ch. 4"
+  - title: "Instruction-Following Evaluation for Large Language Models"
+    resource: "arXiv:2311.07911 (Zhou et al., 2023), §3 Table 3"
+  - title: "Large Language Models Can Follow Instructions, But Not Many at Once"
+    resource: "arXiv:2608.12426v1 (Vasileva, 2026, preprint), abstract, §3-4 and Limitations"
 ---
 
 The **instruction-following** bucket of
@@ -38,7 +42,8 @@ Two public suites are useful templates for custom harness evals:
   constraints: keyword inclusion/frequency, forbidden words, response
   language, paragraph/word/sentence counts, bullet/title/placeholder
   markers, JSON format, choose-from options. Score = fraction of
-  instructions followed. Prefer these wherever a code-based
+  instructions followed, and fraction of prompts with every instruction
+  followed. Prefer these wherever a code-based
   [grader](agent-grader-types.md) can replace a judge.
 - **Broader constraint checklists (INFOBench-style)** — content limits
   ("discuss only climate change"), linguistic guidelines ("Victorian
@@ -47,6 +52,18 @@ Two public suites are useful templates for custom harness evals:
   pass, with aggregate score = criteria met / criteria total. Model-based
   graders work here when calibrated; they can beat crowd annotators while
   still trailing experts.
+
+**Report the all-at-once score, not only the per-instruction one.** Misses
+compound, so the per-instruction fraction flatters a prompt that carries many
+constraints. In the IFEval paper, GPT-4 (November 2023) followed 83.57% of
+individual instructions but every instruction in only 76.89% of prompts. A
+2026 preprint raised the count from 1 to 12 across 15 models, scoring with
+code. At eight constraints the models met each one about 41% of the time and
+all eight 5.7% of the time. The strongest model fell below half at seven
+constraints, and 12 of the 15 at three or fewer. Its constraints are
+mechanical, such as avoiding a letter or hitting an exact count, and it
+leaves out tone and accuracy, so don't borrow its thresholds. Test at the
+number of constraints your product sends.
 
 **Curate your own suite** for the instructions your product actually
 emits — YAML schemas, banned phrases, length caps, persona rules — rather
